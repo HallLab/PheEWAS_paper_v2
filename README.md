@@ -6,10 +6,6 @@ This repository contains Version 2 of the NHANES exposome–phenome-wide associa
 
 The workflow is organized as a seven-step pipeline spanning data preparation, quality control, discovery and replication analyses, formal effect measure modification testing by race/ethnicity, and final visualization.
 
-The original Version 1 repository is available here:
-
-[HallLab/PheEWAS_paper](https://github.com/HallLab/PheEWAS_paper)
-
 ## Repository Structure
 
 ```text
