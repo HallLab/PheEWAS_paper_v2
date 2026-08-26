@@ -1,0 +1,6 @@
+Node_code	Node_label	Number_of_connections	Best_pvalue
+LBXVIA	Vitamin A (ug/dL)	17	3.884212953449128e-15
+LBXCOT	Cotinine (ng/mL)	13	1.397068302333949e-12
+LBXBCD	Cadmium (ug/L)	12	1.7778920938698078e-13
+SMD410	Does anyone smoke in home?	9	4.376235007557181e-10
+LBXGTC	g-tocopherol(ug/dL)	8	4.5306573328824826e-15

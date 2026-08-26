@@ -1,0 +1,6 @@
+Node_code	Node_label	Number_of_connections	Best_pvalue
+LBXHCY	Homocysteine (umol/L)	25	2.1587155122735805e-14
+LBXSGTSI	Gamma glutamyl transferase (U/L)	11	8.955846678882555e-11
+LBXHCT	Hematocrit (%)	6	3.450279280637996e-13
+LBXSTR	Triglycerides (mg/dL)	5	1.7990939160751137e-19
+LBDLYMNO	Lymphocyte number (1000 cells/uL)	5	1.7778920938698078e-13
