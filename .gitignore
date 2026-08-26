@@ -1,0 +1,37 @@
+# Mac
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs / cluster output
+*.log
+*.out
+*.err
+slurm-*
+LSFJOB*
+
+# Temporary files
+tmp/
+temp/
+
+# Credentials
+.env
+*.key
+credentials*
+
+# Raw / restricted / large data
+data/
+raw_data/
+intermediate/
+*.vcf
+*.vcf.gz
+*.bam
+*.bai
+*.pkl
+step1/MainTable_lipid_adjusted_HDL_combined.csv
+step1/nhanes_step1_qc.csv

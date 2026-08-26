@@ -1,0 +1,39 @@
+Variable	Degree	Label
+LBXVIA	17	Vitamin A (ug/dL)
+LBXCOT	13	Cotinine (ng/mL)
+LBXBCD	12	Cadmium (ug/L)
+SMD410	9	Does anyone smoke in home?
+LBXGTC	8	g-tocopherol(ug/dL)
+LBXBPB	7	Lead (ug/dL)
+URXUCO	5	Cobalt, urine (ng/mL)
+SMQ020	5	Smoked at least 100 cigarettes in life
+LBXVIE	5	Vitamin E (ug/dL)
+cigarette_smoking	4	Current Cigarette Smoker?
+LBXFOL	4	Folate, serum (ng/mL)
+LBXB12	4	Vitamin B12, serum (pg/mL)
+total_days_drink_year	4	days drink in year
+LBXRPL	3	Retinyl palmitate(ug/dL)
+taking_birth_control	3	taking_birth_control
+supplement_count	3	total supplement count
+LBXRBF	2	Folate, RBC (ng/mL RBC)
+DSDCOUNT	2	Total # of dietary supplements taken
+quantity_drink_per_day	2	drink per day
+CALCIUM_mg	1	Calcium (mg)
+COPPER_mg	1	Copper (mg)
+FOLIC_ACID_mcg	1	Folic acid (mcg)
+IRON_mg	1	Iron (mg)
+URXUPB	1	Lead, urine (ng/mL)
+MAGNESIUM_mg	1	Magnesium (mg)
+URXUMO	1	Molybdenum, urine (ng/mL)
+PHOSPHORUS_mg	1	Phosphorus (mg)
+POTASSIUM_mg	1	Potassium (mg)
+LBXRST	1	Retinyl stearate(ug/dL)
+RIBOFLAVIN_mg	1	Riboflavin (mg)
+SELENIUM_mcg	1	Selenium (mcg)
+URXUTL	1	Thallium, urine (ng/mL)
+THIAMIN_mg	1	Thiamin (mg)
+VITAMIN_A_IU	1	Vitamin A (IU)
+VITAMIN_B_12_mcg	1	Vitamin B12 (mcg)
+VITAMIN_B_6_mg	1	Vitamin B6 (mg)
+VITAMIN_C_mg	1	Vitamin C (mg)
+total_days_5drink_year	1	days 5 drinks in year

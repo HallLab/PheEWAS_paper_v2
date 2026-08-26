@@ -1,0 +1,1898 @@
+Outcome	Variable	N_complete	Minimum_category_N	Eligibility_reason
+LBXSTR	LBXVIE	9220		eligible
+LBXSTR	LBX128LA	1341		eligible
+LBXFER	URXUCO	959		eligible
+LBXSTR	LBXVIA	9220		eligible
+LBXSUA	LBXVIA	9223		eligible
+LBXSTR	LBX157LA	1329		eligible
+LBXSTR	LBX101LA	1350		eligible
+LBXHCY	LBXFOL	8809		eligible
+LBXSAL	LBXVIA	9225		eligible
+LBDLDL	LBXVIE	4336		eligible
+LBXCRP	taking_birth_control	1488	302.0	eligible
+LBXSBU	LBXVIA	9225		eligible
+LBXHCY	LBXGTC	8725		eligible
+LBXSTR	LBXGTC	9193		eligible
+LBXSTR	LBX167LA	1330		eligible
+LBXHCY	LBXB12	8748		eligible
+LBXHCY	COPPER_mg	8830		eligible
+LBDLDL	LBX167LA	607		eligible
+LBXSTR	LBXRPL	9028		eligible
+LBXSCR	LBXVIA	9225		eligible
+LBDLDL	LBX157LA	605		eligible
+LBDHDL	total_days_drink_year	5011		eligible
+LBXIRN	LBXVIA	3406		eligible
+LBXSIR	LBXVIA	9220		eligible
+LBXSTR	LBXF01LA	1327		eligible
+LBXSTR	LBXF07LA	1328		eligible
+LBXMMA	LBXB12	4444		eligible
+LBXSTR	LBXRST	8864		eligible
+LBXHCY	MAGNESIUM_mg	8852		eligible
+LBXSTR	LBXF06LA	1327		eligible
+LBXHCY	LBXRBF	8817		eligible
+LBDLDL	LBX066LA	614		eligible
+LBXHCT	LBXBPB	9389		eligible
+LBXHCY	supplement_count	8875		eligible
+LBXSTR	LBXF02LA	1326		eligible
+LBXHCY	DSDCOUNT	8879		eligible
+LBXHCY	SELENIUM_mcg	8877		eligible
+LBDLYMNO	LBXCOT	9259		eligible
+LBDLYMNO	LBXBCD	9341		eligible
+LBDLDL	LBX177LA	611		eligible
+LBDLYMNO	cigarette_smoking	5819	2216.0	eligible
+LBXHCY	VITAMIN_B_12_mcg	8771		eligible
+LBXHGB	LBXBCD	9389		eligible
+LBDLDL	LBX128LA	609		eligible
+LBXHCT	LBXBCD	9389		eligible
+LBXSTR	LBXOXY	1417		eligible
+LBXHCY	FOLIC_ACID_mcg	8720		eligible
+LBXHCY	VITAMIN_A_IU	8810		eligible
+LBXSTR	LBX177LA	1343		eligible
+LBXHGB	LBXBPB	9389		eligible
+LBXSCA	LBXVIA	9225		eligible
+LBXSAPSI	LBXCOT	9271		eligible
+LBDNENO	LBXCOT	9259		eligible
+LBDLDL	LBX178LA	611		eligible
+LBXHCT	cigarette_smoking	5847	2228.0	eligible
+LBXHGB	LBXVIA	9232		eligible
+LBXSGTSI	LBXCOT	9269		eligible
+LBXHCY	IRON_mg	8771		eligible
+LBDNENO	cigarette_smoking	5819	2216.0	eligible
+LBXHCY	VITAMIN_C_mg	8781		eligible
+LBXHCY	POTASSIUM_mg	8879		eligible
+LBXHCY	VITAMIN_B_6_mg	8769		eligible
+LBXHGB	cigarette_smoking	5847	2228.0	eligible
+LBXSTR	LBXTNA	1401		eligible
+LBDLDL	LBX183LA	612		eligible
+LBXTIB	taking_birth_control	1475	301.0	eligible
+LBXSAPSI	LBXBCD	9269		eligible
+LBXHCY	RIBOFLAVIN_mg	8787		eligible
+LBXHCY	LBXBPB	8872		eligible
+LBXSTR	LBXF10LA	1316		eligible
+LBDNENO	LBXBCD	9341		eligible
+LBXHCY	LBXVIE	8748		eligible
+LBXRDW	LBXBCD	9389		eligible
+LBXHCY	PHOSPHORUS_mg	8878		eligible
+LBDLDL	LBX172LA	609		eligible
+LBXHCT	LBXVIA	9232		eligible
+LBXSTR	LBX178LA	1346		eligible
+LBXSTR	LBX172LA	1341		eligible
+LBXSTR	LBX183LA	1345		eligible
+LBXRBCSI	LBXBPB	9389		eligible
+LBXSGTSI	LBXGTC	9196		eligible
+LBXMCVSI	LBXCOT	9307		eligible
+LBDMONO	SMD410	9354	1834.0	eligible
+LBDLDL	LBX105LA	609		eligible
+LBXHCY	CALCIUM_mg	8786		eligible
+LBDLDL	LBX146LA	614		eligible
+LBXFER	LBXVIA	2860		eligible
+LBXMCVSI	SMD410	9402	1843.0	eligible
+LBXSAPSI	cigarette_smoking	5773	2199.0	eligible
+LBXSGTSI	quantity_drink_per_day	5002		eligible
+LBXHCY	THIAMIN_mg	8786		eligible
+LBDLYMNO	SMD410	9354	1834.0	eligible
+LBXSBU	LBXCOT	9271		eligible
+LBXEPP	LBXRBF	2886		eligible
+LBXSTB	LBXFOL	9236		eligible
+LBXSCR	URXUPB	3077		eligible
+LBXSATSI	LBXB12	9111		eligible
+LBXMCHSI	total_days_drink_year	5046		eligible
+LBXSTR	LBX052LA	1349		eligible
+LBXBAP	LBXBPB	2594		eligible
+LBDMONO	LBXBCD	9341		eligible
+LBDMONO	LBXCOT	9259		eligible
+LBDLYMNO	SMQ020	8385	4081.0	eligible
+LBXSASSI	LBXB12	9110		eligible
+LBXSAPSI	LBXBPB	9269		eligible
+LBXMCVSI	total_days_drink_year	5046		eligible
+LBDLDL	LBX101LA	614		eligible
+LBXSGTSI	LBXBCD	9267		eligible
+LBDNENO	SMD410	9354	1834.0	eligible
+LBXSGTSI	total_days_drink_year	4997		eligible
+LBXGH	LBXGTC	9198		eligible
+LBXSGTSI	LBXVIA	9223		eligible
+LBXMMA	VITAMIN_B_12_mcg	4421		eligible
+LBXMCVSI	LBXBCD	9389		eligible
+LBXHCY	LBXBCD	8872		eligible
+LBXMMA	supplement_count	4462		eligible
+LBXTIB	LBXVIE	3406		eligible
+LBDLDL	LBXGTC	4321		eligible
+LBXCRP	RHQ540	4007	985.0	eligible
+LBXSGTSI	SMD410	9273	1815.0	eligible
+LBXMCHSI	LBXCOT	9307		eligible
+LBXSTP	LBXVIA	9212		eligible
+LBXMMA	DSDCOUNT	4465		eligible
+LBXSBU	cigarette_smoking	5773	2199.0	eligible
+LBXSUA	LBXBPB	9267		eligible
+LBDLDL	LBX052LA	613		eligible
+LBDLDL	LBX187LA	611		eligible
+LBXMMA	COPPER_mg	4451		eligible
+LBXSGTSI	drink_five_per_day	6696	1100.0	eligible
+LBXSBU	LBXBCD	9269		eligible
+LBXSAPSI	LBXVIA	9225		eligible
+LBXSTR	LBXHPE	1405		eligible
+LBXSAPSI	LBXGTC	9198		eligible
+LBXMCVSI	cigarette_smoking	5847	2228.0	eligible
+LBXCRP	LBXCOT	9318		eligible
+LBXSUA	LBXGTC	9196		eligible
+LBXSASSI	LBXFOL	9172		eligible
+LBXMMA	RIBOFLAVIN_mg	4431		eligible
+LBXFER	LBXGTC	2851		eligible
+LBDHDL	taking_birth_control	1480	299.0	eligible
+LBDNENO	SMQ020	8385	4081.0	eligible
+LBXMCVSI	SMQ020	8433	4101.0	eligible
+LBDHDL	DSDCOUNT	9312		eligible
+LBXHCY	LBXCOT	8819		eligible
+LBDLDL	LBXF07LA	599		eligible
+LBDLDL	LBXVIA	4336		eligible
+LBDPCT	URXUCO	1138		eligible
+LBXMMA	LBXVIE	4402		eligible
+LBXMMA	POTASSIUM_mg	4467		eligible
+LBXHCY	URXUMO	2946		eligible
+LBDHDL	supplement_count	9308		eligible
+LBXMMA	THIAMIN_mg	4431		eligible
+LBDLDL	LBXF10LA	594		eligible
+LBXBAP	LBXGTC	2579		eligible
+LBXSTB	RHQ540	3980	979.0	eligible
+LBXMCHSI	LBXBCD	9389		eligible
+LBXSGTSI	LBXVIE	9223		eligible
+LBDPCT	LBXVIA	3406		eligible
+LBXSTB	LBXCOT	9266		eligible
+LBXSTR	LBX105LA	1335		eligible
+LBXSTR	LBXHXC	1329		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBDLDL	LBX074LA	614		eligible
+LBDMONO	cigarette_smoking	5819	2216.0	eligible
+LBXMCHSI	SMD410	9402	1843.0	eligible
+LBXMCHSI	URXP03	1445		eligible
+LBXHCT	SMD410	9402	1843.0	eligible
+LBXSTR	LBXBHC	1404		eligible
+LBXMMA	MAGNESIUM_mg	4459		eligible
+LBXMMA	VITAMIN_B_6_mg	4423		eligible
+LBXSAL	taking_birth_control	1476	297.0	eligible
+LBXSBU	SMD410	9275	1816.0	eligible
+LBXPLTSI	LBX177LA	1343		eligible
+LBXMCHSI	quantity_drink_per_day	5051		eligible
+LBXRDW	LBXVIA	9232		eligible
+LBXBAP	num_months_longest_job	1326		eligible
+LBXGLU	LBXGTC	4441		eligible
+LBXSGTSI	LBXBPB	9267		eligible
+LBXSATSI	LBXRBF	9143		eligible
+LBDLDL	LBXF02LA	599		eligible
+LBXBAP	DSDCOUNT	2593		eligible
+LBXRDW	URXUCO	3126		eligible
+LBXSOSSI	LBXVIA	9224		eligible
+LBXSAL	URXUCO	3077		eligible
+LBXSGB	supplement_count	9259		eligible
+LBXSCA	LBXRPL	9033		eligible
+LBXBAP	supplement_count	2592		eligible
+LBXSTB	URXUCO	3076		eligible
+LBXMMA	FOLIC_ACID_mcg	4399		eligible
+LBXSTR	LBX087LA	1349		eligible
+URXUMA	LBXGTC	9106		eligible
+LBDHDL	LBXGTC	9215		eligible
+URXUMASI	LBXGTC	4524		eligible
+LBXSTR	LBX146LA	1349		eligible
+LBDLDL	LBXF01LA	600		eligible
+LBDMONO	SMQ020	8385	4081.0	eligible
+LBXSAL	LBXFOL	9241		eligible
+LBXBAP	total_days_drink_year	1434		eligible
+LBDLDL	LBX099LA	608		eligible
+LBXFER	LBX118LA	419		eligible
+LBXIRN	URXUCO	1138		eligible
+LBXHCT	LBXCOT	9307		eligible
+LBXSGTSI	total_days_5drink_year	1837		eligible
+LBXSUA	URXUCS	3077		eligible
+LBXSTR	LBX066LA	1350		eligible
+LBXSBU	LBXRPL	9033		eligible
+LBXSTR	LBX151LA	1334		eligible
+LBXSIR	LBXGTC	9193		eligible
+LBDLDL	LBXF06LA	597		eligible
+LBXSTR	LBX189LA	1297		eligible
+LBDLYMNO	LBXRBF	9285		eligible
+LBXSGB	DSDCOUNT	9263		eligible
+LBXSTR	LBX149LA	1334		eligible
+LBXMCHSI	cigarette_smoking	5847	2228.0	eligible
+LBXSAPSI	LBXD05LA	1333		eligible
+LBXSLDSI	LBXB12	9108		eligible
+LBXSTB	SMD410	9270	1815.0	eligible
+LBXMCVSI	quantity_drink_per_day	5051		eligible
+LBXMOPCT	LBXVIA	9184		eligible
+LBXMMA	VITAMIN_A_IU	4443		eligible
+URXUMA	supplement_count	9629		eligible
+LBXSGTSI	SMQ020	8325	4049.0	eligible
+URXUMASI	supplement_count	4761		eligible
+LBXHCY	quantity_drink_per_day	5032		eligible
+LBXHGB	LBXCOT	9307		eligible
+LBXCRP	cigarette_smoking	5810	2214.0	eligible
+LBXSCR	URXUTL	3077		eligible
+LBXSCLSI	pneu	3948	888.0	eligible
+LBXGH	total_days_drink_year	5039		eligible
+LBXHGB	SMD410	9402	1843.0	eligible
+LBXSGTSI	LBXB12	9177		eligible
+LBXCPSI	LBXVIA	2219		eligible
+LBXSKSI	LBXCOT	9270		eligible
+URXUMA	DSDCOUNT	9633		eligible
+URXUMASI	DSDCOUNT	4764		eligible
+LBXSIR	URXUCO	3076		eligible
+LBDLDL	LBX118LA	610		eligible
+LBXSGTSI	LBX101LA	1349		eligible
+LBXSAPSI	SMD410	9275	1816.0	eligible
+LBXSATSI	LBXVIE	9157		eligible
+LBXTIB	LBXVIA	3406		eligible
+LBXTIB	URXUCO	1138		eligible
+LBXSCA	LBXVIE	9225		eligible
+LBXMMA	SELENIUM_mcg	4467		eligible
+LBXSGTSI	LBX052LA	1348		eligible
+LBXSUA	URXUCO	3077		eligible
+LBXSTR	LBXF05LA	1328		eligible
+LBDEONO	LBXCOT	9259		eligible
+LBXHCY	LBXVIA	8748		eligible
+LBXSTR	LBX195LA	1299		eligible
+LBXPLTSI	LBX167LA	1330		eligible
+LBDLDL	LBX156LA	611		eligible
+LBXSBU	quantity_drink_per_day	5003		eligible
+LBXSBU	LBXB12	9179		eligible
+LBXSC3SI	LBXBCD	9203		eligible
+LBXMMA	PHOSPHORUS_mg	4467		eligible
+LBXTIB	LBX146LA	494		eligible
+LBXSBU	SMQ020	8326	4050.0	eligible
+LBXSTB	LBXBCD	9264		eligible
+LBXMMA	CALCIUM_mg	4435		eligible
+LBDLDL	LBXTCDLA	601		eligible
+LBXPLTSI	LBXVIA	9232		eligible
+LBXSCR	URXUBA	3077		eligible
+LBXHGB	URXUCO	3126		eligible
+LBXSCLSI	LBXVIA	9225		eligible
+LBXTIB	URXUBE	1138		eligible
+LBXIRN	LBXGTC	3394		eligible
+LBXMCHSI	SMQ020	8433	4101.0	eligible
+LBXSTR	LBX110LA	1340		eligible
+LBXSBU	URXETL	2948		eligible
+LBXFER	LBXBHC	425		eligible
+LBXSCLSI	LBXVIE	9225		eligible
+LBXBAP	LBXBCD	2594		eligible
+LBXEPP	URXUCO	965		eligible
+LBXSTB	LBX105LA	1334		eligible
+LBXMCVSI	URXP03	1445		eligible
+LBXSGB	URXOP4	1419		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXHGB	SMD090	4492		eligible
+LBXBAP	VITAMIN_A_IU	2567		eligible
+LBXSCR	URXUCS	3077		eligible
+LBXSTR	LBXPDE	1402		eligible
+LBXMOPCT	LBXGTC	9158		eligible
+LBXHGB	SMD080	4547		eligible
+LBXSKSI	SMQ020	8325	4049.0	eligible
+LBXFER	LBXB12	2863		eligible
+LBXFER	LBXOXY	427		eligible
+LBXMCHSI	total_days_5drink_year	1854		eligible
+LBXSGTSI	LBX157LA	1328		eligible
+LBXSCLSI	LBXB12	9179		eligible
+LBXCRP	SMD410	9339	1831.0	eligible
+LBXSGB	LBXVIA	9212		eligible
+LBXSTB	drink_five_per_day	6693	1098.0	eligible
+LBXFER	LBXHXC	415		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXPLTSI	LBX178LA	1346		eligible
+LBXSGTSI	num_months_longest_job	2842		eligible
+LBDLDL	pneu	1845	429.0	eligible
+LBXMMA	VITAMIN_C_mg	4430		eligible
+LBXSGTSI	URXUCD	3065		eligible
+LBXHGB	URXP04	1459		eligible
+LBXHCT	LBXRBF	9333		eligible
+LBXGH	LBXRPL	9032		eligible
+LBDLDL	LBXRPL	4236		eligible
+LBXSTB	URXP03	1426		eligible
+LBXGH	LBXHXC	1327		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSTB	SMQ020	8321	4047.0	eligible
+LBXBAP	IRON_mg	2561		eligible
+LBXSCR	URXUMO	3077		eligible
+LBXSGTSI	LBX128LA	1340		eligible
+LBXSTR	LBXCOT	9265		eligible
+LBXSBU	LBXRBF	9211		eligible
+LBXBAP	LBXVIA	2579		eligible
+LBXCRP	how_long_estrogen	623		eligible
+LBXSKSI	LBXBCD	9268		eligible
+LBXFER	LBXHPE	423		eligible
+LBXSTR	LBXBCD	9263		eligible
+LBXPLTSI	LBX157LA	1329		eligible
+LBXRDW	LBXVIE	9232		eligible
+LBXSASSI	LBXRBF	9142		eligible
+LBXSTR	LBXTCDLA	1333		eligible
+LBDPCT	LBXGTC	3394		eligible
+LBDBANO	cigarette_smoking	5819	2216.0	eligible
+LBXSTR	LBXF08LA	1321		eligible
+LBXMMA	IRON_mg	4431		eligible
+LBXMCVSI	total_days_5drink_year	1854		eligible
+LBXSGTSI	cigarette_smoking	5772	2198.0	eligible
+LBXHGB	URXP03	1445		eligible
+LBXMCVSI	DUQ100	2410	499.0	eligible
+LBXTIB	LBX177LA	491		eligible
+LBXCRP	LBXGTC	9216		eligible
+LBXMOPCT	taking_birth_control	1496	302.0	eligible
+LBXSAL	LBXF02LA	1326		eligible
+LBDHDL	VITAMIN_B_6_mg	9198		eligible
+LBXSASSI	supplement_count	9203		eligible
+LBXPLTSI	LBX101LA	1350		eligible
+LBDEONO	SMQ020	8385	4081.0	eligible
+LBXRBCSI	LBXBCD	9389		eligible
+LBXSPH	LBXCOT	9269		eligible
+LBDHDL	CALCIUM_mg	9213		eligible
+LBXHCT	URXUCO	3126		eligible
+LBDHDL	LBXRST	8886		eligible
+URXUMA	MAGNESIUM_mg	9605		eligible
+LBXBAP	LBXVIE	2579		eligible
+LBXCPSI	LBXCOT	2229		eligible
+LBXHCT	SMD090	4492		eligible
+LBXSTP	LBXB12	9167		eligible
+LBXBAP	FOLIC_ACID_mcg	2558		eligible
+LBXHGB	LBXVIE	9232		eligible
+URXUMASI	MAGNESIUM_mg	4758		eligible
+LBXSASSI	DSDCOUNT	9207		eligible
+LBDEONO	cigarette_smoking	5819	2216.0	eligible
+LBXSAL	LBXBCD	9269		eligible
+LBXSGTSI	LBXF07LA	1327		eligible
+LBXBAP	VITAMIN_B_6_mg	2560		eligible
+LBXSTR	LBX206LA	1331		eligible
+LBXSASSI	LBXVIE	9156		eligible
+LBXSAPSI	use_water_treatment	9227	2387.0	eligible
+LBDLDL	LBXD01LA	602		eligible
+URXUMA	RHQ540	4146	1002.0	eligible
+LBXSCR	URXP10	1438		eligible
+LBDHDL	VITAMIN_B_12_mcg	9200		eligible
+LBXSTB	smell_tobacco	2429	511.0	eligible
+LBDHDL	RIBOFLAVIN_mg	9215		eligible
+URXUMASI	RHQ540	2038	532.0	eligible
+LBXSBU	URXUCD	3066		eligible
+LBXBAP	VITAMIN_C_mg	2561		eligible
+LBXSTR	LBXPCB	1326		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXHCY	SMD410	8878	1744.0	eligible
+LBXSASSI	LBXRST	8816		eligible
+LBXSATSI	LBXFOL	9173		eligible
+LBXRBCSI	LBXVIA	9232		eligible
+LBDLYMNO	LBX052LA	1340		eligible
+LBDLDL	LBX149LA	607		eligible
+LBDHDL	LBXLUZ	9242		eligible
+LBDMONO	LBXVIA	9184		eligible
+LBXTIB	LBX167LA	488		eligible
+LBXSGTSI	URXETL	2948		eligible
+LBXSKSI	LBXVIA	9224		eligible
+LBXSCA	LBX052LA	1349		eligible
+LBDLYMNO	SMD090	4473		eligible
+LBDLDL	LBX189LA	594		eligible
+LBXHCT	SMD080	4547		eligible
+LBXSAPSI	total_days_drink_year	4998		eligible
+LBXRBCSI	LBXRBF	9333		eligible
+LBXHCT	URXP04	1459		eligible
+LBXMMA	LBXRBF	4425		eligible
+LBXSC3SI	URXP04	1439		eligible
+LBDLDL	LBX151LA	611		eligible
+LBDLDL	LBX087LA	613		eligible
+LBXHCY	LBXRPL	8576		eligible
+LBXSTR	URXETL	2946		eligible
+LBDLDL	LBXLYC	4336		eligible
+LBDEONO	LBXBCD	9341		eligible
+LBXMCHSI	URXP04	1459		eligible
+LBXPLTSI	LBX066LA	1350		eligible
+LBXFER	LBXCOT	2889		eligible
+LBXSTB	URXMHP	2954		eligible
+LBXMMA	LBXGTC	4402		eligible
+LBXSCLSI	LBX101LA	1350		eligible
+URXUMA	CALCIUM_mg	9531		eligible
+URXUMASI	CALCIUM_mg	4729		eligible
+LBXSTR	LBXRBF	9205		eligible
+LBXSGTSI	LBX167LA	1329		eligible
+LBDLDL	LBX110LA	611		eligible
+LBXGLU	supplement_count	4519		eligible
+LBXBAP	RHQ556	47		total_complete_n_below_200
+LBXSTB	URXUMO	3076		eligible
+LBXSATSI	VITAMIN_C_mg	9105		eligible
+LBXSGTSI	LBXRST	8867		eligible
+LBDHDL	VITAMIN_C_mg	9209		eligible
+LBXPLTSI	LBX172LA	1341		eligible
+LBXHCT	URXP03	1445		eligible
+LBXCRP	LBXBCD	9331		eligible
+LBXSATSI	MAGNESIUM_mg	9179		eligible
+LBXGLU	DSDCOUNT	4520		eligible
+LBDHDL	FOLIC_ACID_mcg	9150		eligible
+LBXEPP	LBXVIA	2837		eligible
+LBXSGTSI	LBXF02LA	1325		eligible
+LBXSKSI	URXUTL	3077		eligible
+LBXFER	cigarette_smoking	1521	374.0	eligible
+LBDLDL	LBX195LA	593		eligible
+LBXSCA	LBXBPB	9269		eligible
+LBXGH	LBXB12	9227		eligible
+LBXSCA	LBXB12	9179		eligible
+LBXSTR	taking_birth_control	1476	297.0	eligible
+LBXSPH	taking_birth_control	1476	297.0	eligible
+LBXSAL	LBXF01LA	1327		eligible
+LBXHCY	cigarette_smoking	5645	2218.0	eligible
+LBXBAP	LBXCOT	2594		eligible
+LBXMMA	LBXBPB	4465		eligible
+LBDLDL	LBXF04LA	598		eligible
+LBXSOSSI	LBXBCD	9268		eligible
+LBXSCA	URXUHG	3060		eligible
+LBXGH	LBXPCB	1324		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSATSI	LBX101LA	1348		eligible
+LBDLDL	LBXF08LA	597		eligible
+LBXCPSI	LBXGTC	2219		eligible
+LBXBAP	cigarette_smoking	1363	334.0	eligible
+LBXCRP	SMQ020	8378	4075.0	eligible
+LBXSTR	LBXPDT	1403		eligible
+LBXSKSI	LBXD05LA	1332		eligible
+LBXTIB	LBXB12	3405		eligible
+LBXSASSI	total_days_drink_year	4953		eligible
+LBXHCY	LBXCBC	8382		eligible
+LBXSCA	LBXWME	3315		eligible
+LBXSAPSI	LBX052LA	1349		eligible
+LBXSUA	LBX118LA	1339		eligible
+LBXSAL	LBXB12	9179		eligible
+LBXSTB	LBX066LA	1349		eligible
+LBXSGTSI	LBXALC	9218		eligible
+LBXSGTSI	LBXHXC	1328		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXCRP	LBXCBC	8829		eligible
+LBXRDW	LBXRPL	9039		eligible
+LBDHDL	quantity_drink_per_day	5016		eligible
+LBXSAL	LBXF10LA	1316		eligible
+LBXMCHSI	DUQ100	2410	499.0	eligible
+LBXPLTSI	URXETD	2985		eligible
+LBXSAPSI	SMQ020	8326	4050.0	eligible
+LBDHDL	RHQ540	3993	980.0	eligible
+LBXSKSI	LBXD07LA	1318		eligible
+URXUMA	VITAMIN_C_mg	9530		eligible
+LBXSTR	LBX074LA	1350		eligible
+LBXTIB	LBXRPL	3327		eligible
+LBXTIB	how_long_estrogen	223		eligible
+LBXHCY	total_days_drink_year	5027		eligible
+URXUMASI	VITAMIN_C_mg	4724		eligible
+LBXSKSI	URXP03	1426		eligible
+LBXCRP	LBXBEC	9243		eligible
+LBXFER	LBXTNA	421		eligible
+LBDHDL	LBXHPE	1405		eligible
+LBDHDL	LBXVIA	9242		eligible
+LBXSAL	LBXF04LA	1328		eligible
+LBXSGTSI	LBXBEC	9223		eligible
+LBXSTB	LBX118LA	1339		eligible
+LBDLYMNO	URXP03	1435		eligible
+LBXSPH	URXUMO	3076		eligible
+LBXSGTSI	DUQ100	2380	493.0	eligible
+LBXSAL	LBXF06LA	1327		eligible
+LBXRBCSI	URXMNP	2992		eligible
+LBXBAP	how_many_years_in_house	2594	418.0	eligible
+LBDNENO	LBXVTO	3481		eligible
+LBXFER	LBX153LA	419		eligible
+LBXSPH	LBXRST	8867		eligible
+LBXCPSI	URXETL	720		eligible
+LBDBANO	LBXBCD	9341		eligible
+LBDLDL	LBXF05LA	598		eligible
+LBXSC3SI	LBXWME	3283		eligible
+LBXSASSI	total_days_5drink_year	1828		eligible
+LBXBAP	RIBOFLAVIN_mg	2561		eligible
+LBXSUA	URXUMO	3077		eligible
+LBXSGTSI	URXP15	1297		eligible
+LBXTIB	LBX157LA	486		eligible
+LBXSUA	LBXHPE	1405		eligible
+LBDNENO	URXP04	1449		eligible
+LBXHCY	URXUCS	2946		eligible
+LBXSCLSI	LBX128LA	1341		eligible
+LBXSATSI	quantity_drink_per_day	4958		eligible
+LBDLDL	LBXF03LA	600		eligible
+LBXBAP	COPPER_mg	2577		eligible
+LBXHCY	LBXBEC	8748		eligible
+LBXSPH	SMQ020	8324	4049.0	eligible
+LBXSTR	LBXF04LA	1328		eligible
+LBXMCVSI	URXP04	1459		eligible
+LBXBAP	VITAMIN_B_12_mcg	2561		eligible
+LBXFER	LBX052LA	420		eligible
+LBDHDL	THIAMIN_mg	9214		eligible
+LBXSATSI	VITAMIN_B_12_mcg	9096		eligible
+LBXFER	SMQ120	1113	7.0	category_n_below_200
+LBXSATSI	CALCIUM_mg	9109		eligible
+LBXSATSI	URXUCO	3053		eligible
+LBXBAP	CALCIUM_mg	2566		eligible
+URXUMASI	POTASSIUM_mg	4769		eligible
+LBXSTB	cigarette_smoking	5770	2197.0	eligible
+LBXRBCSI	LBXB12	9234		eligible
+LBXSAL	LBXF07LA	1328		eligible
+LBDLDL	LBXD04LA	599		eligible
+LBXSPH	LBXVIA	9223		eligible
+LBXHCY	URXP03	1440		eligible
+URXUMA	POTASSIUM_mg	9636		eligible
+LBDHDL	LBXCBC	8828		eligible
+URXUMA	VITAMIN_A_IU	9557		eligible
+LBXSTP	SMQ020	8314	4045.0	eligible
+LBXSTR	LBXTHG	9263		eligible
+LBXMCHSI	LBXVIA	9232		eligible
+LBXMMA	LBXFOL	4445		eligible
+URXUMASI	VITAMIN_A_IU	4736		eligible
+LBXSTB	URXP04	1439		eligible
+LBXSGTSI	LBXF06LA	1326		eligible
+LBDLYMNO	RHQ510	4501	535.0	eligible
+LBXCRP	LBXVIA	9243		eligible
+LBXSGB	LBXGTC	9185		eligible
+LBXSPH	LBXRPL	9031		eligible
+LBXSC3SI	URXP03	1426		eligible
+LBXRDW	LBXBPB	9389		eligible
+LBXSGB	LBXVCT	3464		eligible
+LBXSUA	URXMHP	2955		eligible
+LBXHCT	URXUCD	3115		eligible
+LBXMCVSI	LBXD05LA	1333		eligible
+LBXSUA	LBX101LA	1349		eligible
+LBXSTR	LBXF09LA	1315		eligible
+LBXSOSSI	total_days_drink_year	4997		eligible
+URXUMASI	LBXALC	4524		eligible
+LBDNENO	URXP03	1435		eligible
+LBXTIB	LBX128LA	492		eligible
+LBXSTB	LBXD05LA	1332		eligible
+LBXSASSI	VITAMIN_B_12_mcg	9095		eligible
+LBXPLTSI	LBX146LA	1349		eligible
+LBXBAP	POTASSIUM_mg	2595		eligible
+LBXSCR	URXUCO	3077		eligible
+LBXSAPSI	DSDCOUNT	9276		eligible
+LBXSATSI	LBXRST	8817		eligible
+URXUMA	LBXALC	9128		eligible
+LBXHGB	URXUCD	3115		eligible
+LBXRBCSI	LBXGTC	9205		eligible
+LBXSKSI	URXP04	1439		eligible
+LBXSGTSI	LBXOXY	1417		eligible
+LBXSTP	URXUPB	3072		eligible
+LBXPLTSI	LBX151LA	1334		eligible
+LBDLDL	LBX170LA	611		eligible
+LBXSCR	total_days_5drink_year	1837		eligible
+LBXSGTSI	LBX177LA	1342		eligible
+LBXGH	IRON_mg	9274		eligible
+LBXEPP	LBXCOT	2866		eligible
+LBXPLTSI	LBX128LA	1341		eligible
+LBXFER	LBX138LA	420		eligible
+LBXSAPSI	URXP03	1426		eligible
+LBXSGB	LBXWME	3311		eligible
+LBXRDW	LBXCOT	9307		eligible
+LBXSAPSI	supplement_count	9272		eligible
+LBXTIB	LBX172LA	492		eligible
+LBXSATSI	LBXBPB	9201		eligible
+LBXRDW	taking_birth_control	1500	303.0	eligible
+LBXFER	LBXPDE	420		eligible
+LBXSGTSI	URXP03	1426		eligible
+LBXHCT	LBXB12	9234		eligible
+LBXSASSI	VITAMIN_B_6_mg	9094		eligible
+LBXSUA	LBX128LA	1340		eligible
+LBXPLTSI	LBX189LA	1297		eligible
+LBXHCY	URXEQU	2822		eligible
+LBXHGB	LBX167LA	1330		eligible
+LBXSTB	LBXGTC	9194		eligible
+LBXBAP	LBXB12	2593		eligible
+LBXSC3SI	quantity_drink_per_day	4959		eligible
+LBXSC3SI	SMQ210	4125	234.0	eligible
+LBXIRN	total_days_drink_year	1779		eligible
+LBXHCY	age_started_birth_control	2678		eligible
+LBXSTR	LBXBEC	9220		eligible
+LBXSASSI	FOLIC_ACID_mcg	9046		eligible
+LBXPLTSI	LBXBCD	9389		eligible
+LBXSATSI	num_months_longest_job	2840		eligible
+LBXGH	DSDCOUNT	9388		eligible
+LBXSUA	total_days_drink_year	4996		eligible
+LBXGH	supplement_count	9384		eligible
+LBXCRP	LBXRBF	9273		eligible
+LBXSTR	LBXCBC	8806		eligible
+LBXSATSI	VITAMIN_A_IU	9135		eligible
+LBXSIR	quantity_drink_per_day	4999		eligible
+LBXFER	RHQ540	2191	178.0	category_n_below_200
+LBDBANO	LBXRST	8832		eligible
+LBXCPSI	SMD055	524		eligible
+LBDHDL	LBXCRY	9202		eligible
+LBXTIB	LBX178LA	493		eligible
+LBXSBU	URXUPB	3077		eligible
+LBDLYMNO	LBXGTC	9158		eligible
+LBDEONO	SMD410	9354	1834.0	eligible
+LBXRBCSI	total_days_drink_year	5046		eligible
+LBDHDL	LBXFOL	9277		eligible
+LBXSUA	num_months_longest_job	2842		eligible
+LBXCRP	LBXALC	9238		eligible
+LBXSGB	LBXHPE	1403		eligible
+LBXSATSI	SELENIUM_mcg	9204		eligible
+LBXRDW	LBXFOL	9298		eligible
+LBXSAPSI	LBXTHG	9269		eligible
+LBDHDL	LBXOXY	1417		eligible
+LBXCRP	LBXD05LA	1333		eligible
+LBXSGB	URXUPB	3072		eligible
+LBXSCLSI	LBX052LA	1349		eligible
+LBXSC3SI	URXOP4	1420		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXHCY	DR1TVARA	8518		eligible
+LBDMONO	quantity_drink_per_day	5024		eligible
+LBXBAP	taking_birth_control	626	131.0	category_n_below_200
+LBXSAL	LBXPCB	1326		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSGTSI	LBXTNA	1401		eligible
+LBXCPSI	LBXBCD	2230		eligible
+LBXSTR	LBXHCB	1404		eligible
+LBXHCT	SMQ020	8433	4101.0	eligible
+LBXSGTSI	LBXF01LA	1326		eligible
+LBXLYPCT	RHQ540	4019	990.0	eligible
+LBDNENO	SMD100CO	4217		eligible
+LBXMMA	LBXRPL	4402		eligible
+LBDLYMNO	LBXD05LA	1324		eligible
+URXUMASI	SELENIUM_mcg	4768		eligible
+LBDLDL	LBX028LA	602		eligible
+LBXGLU	CALCIUM_mg	4460		eligible
+URXUMA	SELENIUM_mcg	9631		eligible
+LBXSC3SI	LBXGTC	9132		eligible
+LBXTIB	LBXF06LA	493		eligible
+LBXSATSI	FOLIC_ACID_mcg	9047		eligible
+LBXSC3SI	URXETL	2925		eligible
+LBXHCY	URXUCO	2946		eligible
+LBDLDL	LBXTNA	653		eligible
+LBXTIB	LBX101LA	495		eligible
+LBXTIB	URXETL	1106		eligible
+LBXCRP	URXP04	1443		eligible
+LBXPLTSI	LBX149LA	1334		eligible
+LBXSATSI	THIAMIN_mg	9110		eligible
+LBXSASSI	VITAMIN_C_mg	9104		eligible
+LBXHCY	URXP04	1453		eligible
+URXUMASI	LBXLUZ	4524		eligible
+LBXSATSI	LBXVIA	9157		eligible
+LBDNENO	LBXD05LA	1324		eligible
+LBXSATSI	LBX157LA	1327		eligible
+URXUMA	LBXLUZ	9133		eligible
+LBXSLDSI	LBXD05LA	1331		eligible
+LBDNENO	SMQ050	4619		eligible
+LBXLYPCT	LBXRBF	9285		eligible
+LBXSCA	LBX157LA	1329		eligible
+LBXHGB	LBXRBF	9333		eligible
+LBXNEPCT	RHQ540	4019	990.0	eligible
+LBXGH	LBXHPE	1404		eligible
+LBXBAP	SELENIUM_mcg	2595		eligible
+LBXSASSI	CALCIUM_mg	9108		eligible
+LBXHCY	LBXALC	8744		eligible
+LBXSIR	total_days_drink_year	4994		eligible
+LBXRBCSI	LBX178LA	1346		eligible
+LBXSTR	cigarette_smoking	5771	2198.0	eligible
+LBXHCT	URXUBA	3126		eligible
+LBXSATSI	POTASSIUM_mg	9208		eligible
+LBXCPSI	LBXRST	2219		eligible
+LBXTIB	LBX066LA	495		eligible
+LBDHDL	how_long_estrogen	620		eligible
+LBXSUA	LBXPCB	1325		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXPLTSI	LBX195LA	1299		eligible
+LBXSTR	LBXMIR	1392		eligible
+LBXSTB	taking_birth_control	1476	297.0	eligible
+URXUMA	COPPER_mg	9581		eligible
+LBXGH	CALCIUM_mg	9288		eligible
+LBDLDL	LBXCRY	4315		eligible
+LBXSTR	URXUHG	3058		eligible
+LBDHDL	COPPER_mg	9261		eligible
+LBXSATSI	RIBOFLAVIN_mg	9111		eligible
+LBXSKSI	SMD090	4436		eligible
+LBXSASSI	THIAMIN_mg	9109		eligible
+LBXSPH	SMD410	9273	1816.0	eligible
+LBXSCR	SMQ020	8326	4050.0	eligible
+LBXHGB	URXUBA	3126		eligible
+LBXBAP	MAGNESIUM_mg	2587		eligible
+LBXSGTSI	SMQ210	4124	234.0	eligible
+LBXSTR	LBX099LA	1337		eligible
+URXUMASI	COPPER_mg	4747		eligible
+LBXSTR	LBXD04LA	1330		eligible
+LBXEPP	LBXBPB	2900		eligible
+LBXSKSI	SMD410	9274	1816.0	eligible
+LBXBAP	THIAMIN_mg	2561		eligible
+LBXSATSI	LBXPCB	1325		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXHCY	URXETL	2827		eligible
+LBXSATSI	total_days_drink_year	4954		eligible
+LBXSTB	LBX074LA	1349		eligible
+URXUMA	LBXBEC	9133		eligible
+LBXSATSI	VITAMIN_B_6_mg	9095		eligible
+URXUMASI	LBXBEC	4524		eligible
+LBDEONO	LBXB12	9186		eligible
+LBXEPP	SMQ020	2412	901.0	eligible
+LBXSCR	quantity_drink_per_day	5003		eligible
+LBXMCVSI	SXQ265	4751	250.0	eligible
+LBXSASSI	RIBOFLAVIN_mg	9110		eligible
+LBXIRN	quantity_drink_per_day	1779		eligible
+LBXSGTSI	LBX172LA	1340		eligible
+LBXSAL	PHOSPHORUS_mg	9275		eligible
+URXUMA	URXMZP	3121		eligible
+LBXSAPSI	LBXF07LA	1328		eligible
+LBXPLTSI	URXETL	2985		eligible
+URXUMASI	URXMZP	1576		eligible
+LBXSTR	LBX156LA	1343		eligible
+LBXHGB	LBXB12	9234		eligible
+LBXBAP	LBXLUZ	2579		eligible
+LBXSAPSI	LBX105LA	1335		eligible
+LBXSAPSI	LBXLUZ	9225		eligible
+LBXSAPSI	LBXVID	9275		eligible
+LBXBAPCT	LBXVIE	9184		eligible
+LBXCRP	LBXCRY	9203		eligible
+LBXSOSSI	LBX105LA	1334		eligible
+LBXBAPCT	LBX101LA	1341		eligible
+LBDHDL	LBXLYC	9242		eligible
+LBXSAL	SELENIUM_mcg	9272		eligible
+LBXSTR	LBXD01LA	1335		eligible
+LBXSAPSI	LBXCRY	9185		eligible
+LBXSTR	RHQ540	3980	979.0	eligible
+LBXSBU	LBXFOL	9241		eligible
+LBXSAL	SMQ020	8326	4050.0	eligible
+LBXMCVSI	LBXVIA	9232		eligible
+LBXSGTSI	LBXCRY	9183		eligible
+LBXMMA	LBXVIA	4402		eligible
+LBXSAPSI	LBXALC	9220		eligible
+LBDNENO	SMD090	4473		eligible
+LBDLDL	LBX206LA	608		eligible
+LBXFER	quantity_drink_per_day	1455		eligible
+LBDHDL	SMD080	4511		eligible
+LBXSGTSI	LBX183LA	1344		eligible
+LBXSGTSI	LBXHPE	1405		eligible
+LBXCRP	SMD090	4466		eligible
+LBXSTB	SMD055	1032		eligible
+LBDLYMNO	smell_tobacco	2456	515.0	eligible
+LBXSC3SI	LBXB12	9113		eligible
+LBXSCLSI	LBXOXY	1417		eligible
+LBXSGTSI	LBXF10LA	1315		eligible
+LBXPLTSI	SMQ210	4195	236.0	eligible
+LBXSTB	LBXOXY	1417		eligible
+LBDLYMNO	LBX066LA	1341		eligible
+LBDLDL	LBXOXY	662		eligible
+LBXSASSI	VITAMIN_A_IU	9134		eligible
+LBXSAPSI	URXP04	1439		eligible
+LBXHGB	LBXWME	3340		eligible
+LBXSAL	LBXD04LA	1330		eligible
+URXUMASI	URXMNP	1576		eligible
+LBXHCY	DR1TFDFE	8518		eligible
+LBXHGB	quantity_drink_per_day	5051		eligible
+URXUMA	URXMNP	3121		eligible
+LBDBANO	SMQ020	8385	4081.0	eligible
+LBDLYMNO	URXP04	1449		eligible
+LBDHDL	cigarette_smoking	5796	2208.0	eligible
+LBDHDL	IRON_mg	9199		eligible
+LBXBAP	URXP15	748		eligible
+LBXNEPCT	number_close_friends	5296		eligible
+LBXMMA	RHQ540	1902	509.0	eligible
+LBXIRN	URXMHP	1107		eligible
+LBXSAL	POTASSIUM_mg	9276		eligible
+LBXSGTSI	LBXCBC	8809		eligible
+LBXSGB	SXQ265	4692	249.0	eligible
+LBDHDL	LBXTHG	9305		eligible
+LBXSBU	LBXD01LA	1335		eligible
+LBXTIB	LBX183LA	493		eligible
+LBXSIR	URXMHP	2954		eligible
+LBXSLDSI	SMQ020	8257	4015.0	eligible
+LBXSASSI	MAGNESIUM_mg	9178		eligible
+LBXSUA	LBXF10LA	1315		eligible
+LBDLDL	LBXLUZ	4336		eligible
+LBXSKSI	LBXBPB	9268		eligible
+LBXHCT	URXMNP	2992		eligible
+LBXSGB	LBXPDT	1401		eligible
+LBXRBCSI	URXUCS	3126		eligible
+LBXSTB	LBX052LA	1348		eligible
+LBXSCR	LBXVID	9275		eligible
+LBXSCR	num_months_longest_job	2842		eligible
+LBXSTR	total_days_drink_year	4995		eligible
+LBXSC3SI	LBXVTO	3465		eligible
+LBXSAPSI	URXUHG	3060		eligible
+LBXSOSSI	SMQ020	8325	4049.0	eligible
+LBXFER	total_days_5drink_year	446		eligible
+LBXSUA	LBXF06LA	1326		eligible
+LBXFER	LBXBEC	2860		eligible
+LBDLDL	LBX153LA	614		eligible
+LBXCPSI	SMD410	2229	453.0	eligible
+LBXBAP	LBXRBF	2574		eligible
+LBXSCR	LBXBPB	9269		eligible
+LBXSKSI	cigarette_smoking	5772	2198.0	eligible
+LBXHCT	LBXF06LA	1327		eligible
+LBXSCR	URXUHG	3060		eligible
+LBXSUA	LBX052LA	1348		eligible
+LBDHDL	VITAMIN_A_IU	9239		eligible
+LBXHCY	DR1TRET	8518		eligible
+LBDMONO	SMD070	4171		eligible
+LBDNENO	SMD080	4528		eligible
+LBXSTP	LBXPDT	1401		eligible
+LBXSGB	LBXD03LA	1331		eligible
+LBXPLTSI	LBX110LA	1340		eligible
+LBXSASSI	quantity_drink_per_day	4957		eligible
+LBXSLDSI	cigarette_smoking	5724	2177.0	eligible
+LBXSCA	LBXVAR	2594		eligible
+LBXSTB	LBX099LA	1336		eligible
+LBXSGTSI	LBXVTO	3498		eligible
+LBXHGB	LBXGTC	9205		eligible
+LBXCRP	URXUMO	3104		eligible
+LBXSAPSI	URXUCD	3066		eligible
+LBXSTR	LBXALC	9215		eligible
+LBXSCA	URXMNP	2955		eligible
+LBXGLU	VITAMIN_C_mg	4459		eligible
+LBXSC3SI	URXOP2	1430		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBDEONO	SMD100CO	4217		eligible
+LBXSATSI	COPPER_mg	9157		eligible
+LBXSTR	LBX028LA	1326		eligible
+LBDLYMNO	LBXRST	8832		eligible
+LBXSGTSI	URXUTU	3076		eligible
+LBXFER	LBX101LA	420		eligible
+LBXGH	SXQ280	2392	606.0	eligible
+LBXBAP	LBXFOL	2592		eligible
+LBXSOSSI	LBX146LA	1348		eligible
+LBXGLU	LBX118LA	626		eligible
+LBDLYMNO	URXUHG	3096		eligible
+LBXSCLSI	LBXVCT	3468		eligible
+LBXSUA	URXP12	1307		eligible
+LBXSAL	LBXLUZ	9225		eligible
+LBXSAL	LBXF03LA	1330		eligible
+LBXHGB	LBX101LA	1350		eligible
+LBXSTR	URXP07	1431		eligible
+LBXHGB	LBX178LA	1346		eligible
+LBXEOPCT	LBXVDB	3526		eligible
+LBDHDL	MAGNESIUM_mg	9283		eligible
+LBXTIB	LBX105LA	491		eligible
+LBDPCT	URXETL	1106		eligible
+LBXRBCSI	LBXF01LA	1327		eligible
+LBXMOPCT	LBX074LA	1341		eligible
+LBXFER	LBXPCB	415		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSGB	LBXODT	1388		eligible
+LBXHCY	DR1TFA	8518		eligible
+LBXSOSSI	LBX153LA	1348		eligible
+LBXSTR	URXP04	1439		eligible
+LBXPLTSI	LBXFOL	9298		eligible
+LBXHGB	SMD070	4190		eligible
+LBXHGB	SMQ020	8433	4101.0	eligible
+LBXRBCSI	SMQ120	4194	386.0	eligible
+LBDLYMNO	LBXHXC	1320		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSCA	URXP14	1319		eligible
+LBDHDL	total_days_5drink_year	1846		eligible
+LBDLYMNO	LBX074LA	1341		eligible
+LBXSIR	LBXFOL	9235		eligible
+LBXGH	LBXPDT	1402		eligible
+LBXTIB	LBXF10LA	491		eligible
+LBDNENO	SMD100TR	4218		eligible
+LBXSTP	LBXODT	1388		eligible
+LBXSTR	URXDMA	2935		eligible
+LBXSGTSI	LBX178LA	1345		eligible
+LBXPLTSI	LBX206LA	1331		eligible
+LBXSPH	LBXFOL	9239		eligible
+LBXSTB	SMQ050	4581		eligible
+LBDHDL	LBXALC	9237		eligible
+LBXSAPSI	URXMNP	2955		eligible
+LBXHGB	LBXVBZ	3546		eligible
+LBXSUA	LBXPDT	1403		eligible
+LBXSTR	LBX196LA	1343		eligible
+LBXSGTSI	URXP04	1439		eligible
+LBXRBCSI	LBXF06LA	1327		eligible
+LBXSCA	LBX128LA	1341		eligible
+LBXSASSI	COPPER_mg	9156		eligible
+LBXSCLSI	LBXVXY	3573		eligible
+LBXSAL	LBXD05LA	1333		eligible
+LBXSCR	URXP05	1383		eligible
+LBXSAPSI	quantity_drink_per_day	5003		eligible
+LBXGH	LBXBPB	9380		eligible
+LBXSCA	LBX101LA	1350		eligible
+LBXSUA	LBX074LA	1349		eligible
+LBXSTP	SMQ120	4122	379.0	eligible
+LBXSCLSI	LBX157LA	1329		eligible
+LBXTIB	LBXRBF	3415		eligible
+LBDLDL	LBX138LA	612		eligible
+LBXCRP	LBX146LA	1349		eligible
+LBXHCT	LBXF09LA	1315		eligible
+LBXSGB	LBXTO1	2591		eligible
+LBDHDL	LBX128LA	1341		eligible
+LBXSCLSI	LBXTNA	1401		eligible
+LBXSUA	LBXALC	9218		eligible
+LBXBAP	PHOSPHORUS_mg	2595		eligible
+LBXSAL	LBXD03LA	1332		eligible
+LBXSTP	LBXFOL	9229		eligible
+LBDBANO	LBXCOT	9259		eligible
+LBXGH	URXP07	1450		eligible
+URXUMA	LBXCBC	8724		eligible
+LBXSNASI	pneu	3947	887.0	eligible
+LBXHCY	use_water_treatment	8834	2314.0	eligible
+LBXPLTSI	LBX087LA	1349		eligible
+LBXFER	LBX187LA	420		eligible
+LBXSCA	num_months_longest_job	2842		eligible
+LBXFER	LBX170LA	419		eligible
+LBXRDW	LBXLUZ	9232		eligible
+LBXSIR	LBXVIE	9220		eligible
+LBXHCT	LBXME	2595		eligible
+LBXSC3SI	RHQ510	4423	528.0	eligible
+LBXSKSI	URXP10	1438		eligible
+LBXSATSI	total_days_5drink_year	1828		eligible
+LBXSASSI	SELENIUM_mcg	9203		eligible
+LBXSPH	LBXB12	9177		eligible
+LBXHGB	LBXME	2595		eligible
+LBXCPSI	LBXCBC	2219		eligible
+LBDHDL	URXMNP	2965		eligible
+URXUMASI	LBXCBC	4524		eligible
+LBXFER	LBX099LA	414		eligible
+LBXSCA	URXUCS	3077		eligible
+LBXHCT	SMD070	4190		eligible
+LBXSASSI	LBXPDT	1403		eligible
+LBXFER	URXMEP	928		eligible
+LBXHCY	LBXRST	8427		eligible
+LBXSCLSI	LBXPDT	1403		eligible
+LBXSAL	URXUSB	3077		eligible
+LBXEPP	LBXGTC	2828		eligible
+LBXSTB	URXP10	1438		eligible
+LBXPLTSI	LBX183LA	1345		eligible
+LBXSAPSI	URXP10	1438		eligible
+LBDNENO	URXETL	2969		eligible
+LBXSATSI	drink_five_per_day	6637	1090.0	eligible
+LBXSPH	URXMBP	2955		eligible
+LBXSC3SI	LBXVXY	3539		eligible
+URXUMASI	URXUCO	1616		eligible
+LBXSASSI	LBXBPB	9200		eligible
+LBXHCT	LBXVTO	3499		eligible
+LBXHGB	LBX128LA	1341		eligible
+LBDPCT	URXMHP	1107		eligible
+URXUMA	URXUCO	3227		eligible
+LBXCRP	LBXMIR	1391		eligible
+LBXBAP	URXUHG	846		eligible
+LBXSCR	URXP14	1319		eligible
+LBXSUA	SMQ120	4123	380.0	eligible
+LBXMOPCT	total_days_drink_year	5019		eligible
+LBXHCY	URXDMA	2815		eligible
+LBXRDW	SMD410	9402	1843.0	eligible
+URXUMA	FOLIC_ACID_mcg	9468		eligible
+LBXHGB	LBX157LA	1329		eligible
+LBDLYMNO	quantity_drink_per_day	5024		eligible
+LBXMMA	LBXCOT	4433		eligible
+LBXSPH	URXMZP	2955		eligible
+LBDLDL	SMD090	2068		eligible
+LBXSAPSI	LBXF08LA	1321		eligible
+LBXSCA	LBXFOL	9241		eligible
+LBXSOSSI	LBX138LA	1347		eligible
+LBXSCA	URXUBE	3077		eligible
+LBXGH	LBXTNA	1400		eligible
+URXUMASI	FOLIC_ACID_mcg	4693		eligible
+LBXSGB	taking_birth_control	1476	297.0	eligible
+LBXFER	SMD410	2891	562.0	eligible
+LBDHDL	LBXF01LA	1327		eligible
+LBXBAP	LBXVID	2591		eligible
+LBXSUA	LBX157LA	1328		eligible
+LBXSUA	URXUTL	3077		eligible
+LBXSTR	SMQ020	8321	4048.0	eligible
+LBXSUA	URXP13	1320		eligible
+LBXSTP	URXUCO	3072		eligible
+LBXSTP	URXP14	1317		eligible
+LBDLYMNO	LBXBHC	1393		eligible
+LBXSTB	URXMBP	2954		eligible
+LBDHDL	LBXTNA	1401		eligible
+LBDMONO	LBXVTO	3481		eligible
+LBDBANO	URXETL	2969		eligible
+LBXHCT	LBXD05LA	1333		eligible
+LBXSTR	SMD410	9269	1814.0	eligible
+LBXHGB	DR1TFDFE	9030		eligible
+LBXSAPSI	LBXBEC	9225		eligible
+LBXMOPCT	first_degree_support	5313	1579.0	eligible
+LBXHCY	DR1TFF	8518		eligible
+LBXSGTSI	LBXPCB	1325		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXGLU	LBXPDT	672		eligible
+LBXSAPSI	taking_birth_control	1476	297.0	eligible
+LBXSASSI	URXUBE	3053		eligible
+LBXSBU	LBXCRY	9185		eligible
+LBDHDL	SELENIUM_mcg	9308		eligible
+LBDMONO	SMQ120	4165	383.0	eligible
+LBXHCY	LBXCRY	8725		eligible
+LBXSCLSI	total_days_drink_year	4998		eligible
+LBXFER	LBXALC	2857		eligible
+LBXSC3SI	LBXALC	9154		eligible
+LBXSLDSI	RHQ540	3955	970.0	eligible
+LBXSAPSI	LBXB12	9179		eligible
+LBXRDW	LBXVID	9341		eligible
+LBXIRN	LBXFOL	3430		eligible
+LBXHGB	LBXVTO	3499		eligible
+LBXGH	LBXPDE	1401		eligible
+LBXSCA	LBXF07LA	1328		eligible
+LBXSKSI	LBXVTO	3498		eligible
+LBXHCY	LBXVBZ	3313		eligible
+LBXSAL	how_long_estrogen	618		eligible
+LBXSGB	LBXBEC	9212		eligible
+LBXSBU	LBXF05LA	1328		eligible
+LBXSTR	LBXVST	3345		eligible
+LBXGH	LBXBHC	1403		eligible
+LBDPCT	total_days_drink_year	1779		eligible
+LBXEPP	LBXB12	2847		eligible
+LBXHCT	LBXVBZ	3546		eligible
+LBXFER	LBX180LA	420		eligible
+LBXCPSI	LBXLYC	2219		eligible
+LBXSAL	LBXHXC	1329		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSTR	LBX194LA	1310		eligible
+LBXSBU	LBXVID	9275		eligible
+LBDLYMNO	LBXVIE	9184		eligible
+LBXHCT	LBXVIE	9232		eligible
+LBXCRP	LBXLUZ	9243		eligible
+LBXSNASI	LBXRPL	9032		eligible
+LBXSCLSI	LBXRPL	9033		eligible
+LBXMMA	URXETL	1439		eligible
+LBXEPP	LBXFOL	2867		eligible
+LBXSUA	URXUPB	3077		eligible
+LBXMCVSI	LBXVTO	3499		eligible
+LBDLYMNO	LBXODT	1380		eligible
+LBXTIB	LBX052LA	495		eligible
+LBXPLTSI	LBXVIE	9232		eligible
+LBXSPH	URXUCO	3076		eligible
+LBXFER	LBXBPB	2890		eligible
+LBXSCA	LBXF06LA	1327		eligible
+LBDNENO	LBXBEC	9184		eligible
+LBDNENO	DSDCOUNT	9355		eligible
+LBXSASSI	drink_five_per_day	6636	1090.0	eligible
+LBDNENO	LBXRST	8832		eligible
+LBXSAPSI	LBX101LA	1350		eligible
+LBXCRP	DR1TATOC	8968		eligible
+LBXBAP	LBXCRY	2579		eligible
+LBXFER	LBX157LA	412		eligible
+LBXMOPCT	cigarette_smoking	5819	2216.0	eligible
+LBXSCA	LBX167LA	1330		eligible
+LBXMCHSI	URXUCO	3126		eligible
+LBXSUA	SMD080	4490		eligible
+LBDNENO	LBXGTC	9158		eligible
+LBXSATSI	DSDCOUNT	9208		eligible
+LBXSUA	URXUBA	3077		eligible
+LBXHGB	LBXD05LA	1333		eligible
+LBXCRP	URXUCD	3093		eligible
+LBXMCHSI	URXP10	1458		eligible
+LBXSAPSI	LBX167LA	1330		eligible
+LBXSCLSI	LBXFOL	9241		eligible
+LBXPLTSI	LBXHCB	1404		eligible
+LBXSOSSI	URXUMO	3077		eligible
+LBXSGB	LBXLUZ	9212		eligible
+LBXRDW	RHQ540	4049	995.0	eligible
+LBXRDW	SMD055	1053		eligible
+LBDLYMNO	URXETL	2969		eligible
+LBXSAPSI	LBXFOL	9241		eligible
+LBXSAPSI	LBXLYC	9225		eligible
+LBXSUA	LBXF01LA	1326		eligible
+LBXSTB	LBXTNA	1401		eligible
+LBXHCT	LBX167LA	1330		eligible
+LBXGH	LBX187LA	1343		eligible
+LBXSTP	LBXVCT	3464		eligible
+LBXHCT	SMQ120	4194	386.0	eligible
+LBXSGB	SMQ210	4122	233.0	eligible
+LBXSCLSI	URXMBP	2955		eligible
+LBDEONO	LBXVDB	3526		eligible
+URXUMASI	VITAMIN_B_12_mcg	4717		eligible
+LBXEPP	cigarette_smoking	1526	373.0	eligible
+LBXIRN	taking_birth_control	1475	301.0	eligible
+URXUMA	VITAMIN_B_12_mcg	9520		eligible
+LBXSATSI	supplement_count	9204		eligible
+LBDNENO	supplement_count	9351		eligible
+LBXHCY	SMD090	4206		eligible
+LBXSCR	URXP06	1437		eligible
+LBXSCLSI	LBX110LA	1340		eligible
+LBXPLTSI	LBX105LA	1335		eligible
+LBXSGB	URXP07	1429		eligible
+LBXSTR	LBXD05LA	1333		eligible
+LBXCRP	LBXOXY	1416		eligible
+LBXCPSI	LBXBEC	2219		eligible
+LBDHDL	DUQ110	478		eligible
+LBXSATSI	LBDRUIU	2591		eligible
+LBXSAL	LBXTCDLA	1333		eligible
+LBXNEPCT	LBXHA	9280	4142.0	eligible
+LBDMONO	URXP04	1449		eligible
+LBXSTP	LBXBCD	9256		eligible
+LBXSOSSI	LBX099LA	1336		eligible
+LBXSTB	LBXCRY	9181		eligible
+LBXSC3SI	SMD410	9209	1804.0	eligible
+LBXMCHSI	SMD090	4492		eligible
+LBXSIR	taking_birth_control	1476	297.0	eligible
+LBXSC3SI	URXUTL	3053		eligible
+LBXSNASI	LBXVIE	9224		eligible
+LBDHDL	DR1TSUGR	8941		eligible
+LBXSASSI	URXUCO	3053		eligible
+LBXSGTSI	URXDMA	2937		eligible
+LBXPLTSI	use_water_treatment	9353	2409.0	eligible
+LBXSGTSI	supplement_count	9270		eligible
+LBXSAL	URXP14	1319		eligible
+LBXSGTSI	LBXVXY	3572		eligible
+LBXSCA	URXP04	1439		eligible
+LBXNEPCT	LBXRBF	9285		eligible
+LBXHCT	LBXHPE	1405		eligible
+LBXSTP	LBXCOT	9258		eligible
+LBXSCR	LBXVST	3346		eligible
+LBXSTR	URXUSB	3075		eligible
+LBXHGB	SMQ120	4194	386.0	eligible
+LBXHGB	LBX206LA	1331		eligible
+LBDNENO	LBXCBC	8773		eligible
+LBXSC3SI	URXP06	1437		eligible
+LBXBAP	RHQ540	1003	87.0	category_n_below_200
+LBXSATSI	LBXBHC	1404		eligible
+LBXHCY	LBXVTO	3273		eligible
+LBXCRP	URXP07	1435		eligible
+LBXSCA	LBX066LA	1350		eligible
+LBXSC3SI	LBX105LA	1335		eligible
+LBDLYMNO	LBXBPB	9341		eligible
+LBXFER	LBXF04LA	416		eligible
+LBXCRP	SMD055	1043		eligible
+LBXCRP	URXP03	1430		eligible
+LBXCRP	URXDMA	2951		eligible
+LBXSGB	LBXCRY	9172		eligible
+LBXSAL	LBXF05LA	1328		eligible
+LBXHCY	URXP07	1445		eligible
+LBXCRP	LBX052LA	1349		eligible
+LBXRDW	LBXCRY	9192		eligible
+URXUMA	DR1TVK	9255		eligible
+LBXCRP	LBXF08LA	1321		eligible
+LBXHCY	total_days_5drink_year	1848		eligible
+LBXSCR	pneu	3948	888.0	eligible
+LBXBAP	ever_loud_noise_gt3_2	692	187.0	category_n_below_200
+LBXSGTSI	LBXDIE	1400		eligible
+LBXCPSI	LBXALC	2219		eligible
+LBDMONO	URXUHG	3096		eligible
+LBXRBCSI	LBX183LA	1345		eligible
+LBXHCT	LBXF01LA	1327		eligible
+LBXSLDSI	LBXRPL	8962		eligible
+LBXSBU	LBXBEC	9225		eligible
+LBXGH	LBXCBC	8812		eligible
+LBXSTP	LBXHPE	1403		eligible
+LBDNENO	LBXLUZ	9184		eligible
+LBXPLTSI	quantity_drink_per_day	5051		eligible
+LBDHDL	SMD090	4456		eligible
+URXUMASI	DR1TVK	4560		eligible
+LBXGLU	LBXBHC	675		eligible
+LBXSTP	LBXD02LA	1324		eligible
+LBDHDL	LBXBEC	9242		eligible
+LBDHDL	LBX105LA	1335		eligible
+LBXSCA	cigarette_smoking	5773	2199.0	eligible
+LBXRBCSI	URXP11	1314		eligible
+LBDNENO	SMQ210	4166	234.0	eligible
+LBXMCHSI	LBXD05LA	1333		eligible
+LBXSBU	LBXLUZ	9225		eligible
+LBXSGB	LBXALC	9207		eligible
+LBDNENO	first_degree_support	5313	1579.0	eligible
+LBXSUA	DR1TFA	8906		eligible
+LBXCPSI	LBXVOX	588		eligible
+LBDLYMNO	LBXRPL	8991		eligible
+LBXRBCSI	LBXF09LA	1315		eligible
+LBXSCLSI	LBXHXC	1329		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSUA	LBXBEC	9223		eligible
+LBXRDW	LBXALC	9227		eligible
+LBXCRP	SMQ050	4613		eligible
+LBXBAP	URXP12	750		eligible
+LBXLYPCT	LBXBHC	1393		eligible
+LBDMONO	smell_tobacco	2456	515.0	eligible
+LBXSC3SI	LBXCOT	9205		eligible
+LBXPLTSI	LBXGTC	9205		eligible
+LBXHGB	LBXWCM	3411		eligible
+LBXSTB	LBX128LA	1340		eligible
+LBXHCY	LBXLUZ	8748		eligible
+LBDHDL	LBX052LA	1349		eligible
+LBXMOPCT	URXP07	1441		eligible
+LBXEPP	RHQ540	2196	182.0	category_n_below_200
+LBXSCR	URXMHP	2955		eligible
+LBXSAL	LBXVIE	9225		eligible
+LBXPLTSI	LBXCOT	9307		eligible
+LBXSATSI	LBXPDE	1402		eligible
+LBXSOSSI	LBX118LA	1339		eligible
+LBXSAL	LBXBEC	9225		eligible
+LBXIRN	LBXVIE	3406		eligible
+LBDMONO	DUQ110	481		eligible
+LBXSAL	LBXHA	9279	4147.0	eligible
+LBDNENO	LBXVST	3333		eligible
+LBDNENO	use_water_treatment	9305	2395.0	eligible
+LBXTIB	LBXF01LA	493		eligible
+LBDLDL	LBXBEC	4336		eligible
+LBXHGB	URXP07	1451		eligible
+LBDMONO	LBXIHG	9268		eligible
+LBXRBCSI	IRON_mg	9289		eligible
+LBXMOPCT	DSDCOUNT	9355		eligible
+LBXSUA	LBXF02LA	1325		eligible
+LBXMCHSI	URXP02	1498		eligible
+LBXSTB	URXP05	1383		eligible
+LBXHGB	LBX066LA	1350		eligible
+LBXSATSI	DUQ100	2379	493.0	eligible
+LBXSTR	LBXDIE	1400		eligible
+LBDNENO	SMD100NI	4218		eligible
+LBXFER	URXOP6	446		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXTIB	LBXF02LA	493		eligible
+LBDBANO	SMD410	9354	1834.0	eligible
+LBXTIB	LBX195LA	479		eligible
+LBXBAPCT	URXUBE	3114		eligible
+LBXSBU	SMD090	4436		eligible
+LBDBANO	URXUBE	3114		eligible
+LBXMMA	LBXVID	4451		eligible
+LBDHDL	LBXHE1	5372	2097.0	eligible
+LBXBAPCT	LBXHE1	5335	2083.0	eligible
+LBXSUA	URXDAZ	2948		eligible
+LBXSOSSI	LBX187LA	1344		eligible
+LBXCRP	URXETL	2963		eligible
+URXUMASI	PHOSPHORUS_mg	4769		eligible
+URXUMA	LBXCRY	9093		eligible
+LBXMOPCT	LBXME	2578		eligible
+LBXMMA	SMD130	193		total_complete_n_below_200
+LBXEOPCT	LBXB12	9186		eligible
+LBXSOSSI	taking_birth_control	1476	297.0	eligible
+URXUMASI	LBXCRY	4524		eligible
+URXUMA	PHOSPHORUS_mg	9635		eligible
+LBXSAL	LBX118LA	1340		eligible
+LBXSUA	DR1TFDFE	8906		eligible
+LBXSTB	LBX167LA	1329		eligible
+LBXSAPSI	POTASSIUM_mg	9276		eligible
+LBXMOPCT	LBXCOT	9259		eligible
+LBDLYMNO	LBXVST	3333		eligible
+LBDNENO	LBXALC	9179		eligible
+LBXHGB	LBXHPE	1405		eligible
+LBXMOPCT	supplement_count	9351		eligible
+LBXSATSI	PHOSPHORUS_mg	9207		eligible
+LBXSAL	LBXCRY	9185		eligible
+LBXSC3SI	URXUCS	3053		eligible
+LBXSGTSI	LBXBHC	1404		eligible
+LBXLYPCT	LBX052LA	1340		eligible
+LBXRBCSI	LBXF02LA	1326		eligible
+LBXBAP	LBXALC	2579		eligible
+LBXSAPSI	num_months_longest_job	2842		eligible
+LBXSASSI	POTASSIUM_mg	9207		eligible
+LBXSKSI	SMD070	4135		eligible
+LBDBANO	SMD090	4473		eligible
+LBXSOSSI	URXOP4	1419		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXHGB	IRON_mg	9289		eligible
+LBXSNASI	taking_birth_control	1476	297.0	eligible
+LBXSGTSI	URXP10	1438		eligible
+LBXMCVSI	LBXGTC	9205		eligible
+LBDBANO	DR1TSUGR	8985		eligible
+LBDLDL	LBXRBF	4345		eligible
+LBXGLU	LBX180LA	628		eligible
+LBXSUA	URXUHG	3060		eligible
+LBDMONO	pneu	3987	899.0	eligible
+LBXSTR	LBXD02LA	1325		eligible
+LBDHDL	LBXMS1	4615	1117.0	eligible
+URXUMASI	URXUSB	1616		eligible
+URXUMA	URXUSB	3227		eligible
+LBXCRP	LBXTHG	9331		eligible
+LBXSBU	total_days_drink_year	4998		eligible
+LBXCPSI	URXP07	691		eligible
+LBXHCY	URXUBA	2946		eligible
+LBXIRN	RHQ540	2709	412.0	eligible
+LBXBAP	LBXLYC	2579		eligible
+LBXSATSI	LBX167LA	1328		eligible
+LBXSTB	SXQ280	2382	607.0	eligible
+LBXTIB	LBXBCD	3439		eligible
+LBXHCY	SMQ020	8397	4083.0	eligible
+LBXMMA	LBXV4C	1227		eligible
+LBXSGB	THIAMIN_mg	9165		eligible
+LBXSUA	LBX180LA	1347		eligible
+LBXRDW	total_days_drink_year	5046		eligible
+LBXSGB	LBXHBS	9266	2078.0	eligible
+LBXHCT	IRON_mg	9289		eligible
+LBDLYMNO	LBXTNA	1390		eligible
+LBXPLTSI	LBX052LA	1349		eligible
+LBXSAPSI	LBX128LA	1341		eligible
+LBDLYMNO	SMD070	4171		eligible
+LBXSC3SI	LBX167LA	1330		eligible
+LBXSTB	LBXBEC	9221		eligible
+LBXGLU	LBXPDE	673		eligible
+LBDLYMNO	LBXHPE	1394		eligible
+LBDNENO	LBXVBZ	3528		eligible
+LBXMCVSI	URXP01	1508		eligible
+LBXSAL	LBXBPB	9269		eligible
+LBDNENO	LBXCRY	9144		eligible
+LBXSAL	MAGNESIUM_mg	9247		eligible
+LBXFER	LBX195LA	405		eligible
+LBXTIB	LBX151LA	489		eligible
+LBXSUA	LBXF07LA	1327		eligible
+LBXSAL	LBXALC	9220		eligible
+LBXTIB	LBX156LA	491		eligible
+LBXSASSI	LBX170LA	1343		eligible
+LBXSTB	how_long_estrogen	618		eligible
+LBDLYMNO	LBXTCDLA	1324		eligible
+LBXSNASI	SMQ210	4124	233.0	eligible
+LBXSTB	LBXPCB	1325		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXTIB	LBX149LA	493		eligible
+LBXSAPSI	LBXF01LA	1327		eligible
+LBDHDL	POTASSIUM_mg	9312		eligible
+LBXSATSI	LBXGHC	1400		eligible
+LBXHCT	LBX178LA	1346		eligible
+LBXSBU	LBX177LA	1343		eligible
+LBXSIR	URXDAZ	2947		eligible
+LBXSBU	pneu	3948	888.0	eligible
+LBXMCVSI	URXP02	1498		eligible
+LBXGH	LBXCOT	9300		eligible
+LBXMCVSI	LBXVCT	3468		eligible
+LBXSUA	DSDCOUNT	9274		eligible
+LBXSCLSI	LBX087LA	1349		eligible
+URXUMA	SMQ050	4734		eligible
+LBXHCY	URXUTL	2946		eligible
+URXUMASI	SMQ050	2234		eligible
+LBXSCLSI	LBX149LA	1334		eligible
+LBXSOSSI	LBXD01LA	1334		eligible
+LBDLDL	LBXCBC	4110		eligible
+LBXSC3SI	LBXBEC	9159		eligible
+LBXSAPSI	LBXF02LA	1326		eligible
+LBXSBU	URXP10	1438		eligible
+LBXSTR	LBXVTO	3498		eligible
+LBXSGTSI	URXUHG	3059		eligible
+LBDLDL	LBXHXC	597		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXGH	URXUCO	3118		eligible
+LBDEONO	LBXVST	3333		eligible
+LBXCRP	URXUSB	3104		eligible
+LBXSTP	SXQ265	4692	249.0	eligible
+LBXRBCSI	LBX172LA	1341		eligible
+LBXSGB	RIBOFLAVIN_mg	9166		eligible
+LBXSAL	LBXCOT	9271		eligible
+LBXSGTSI	DSDCOUNT	9274		eligible
+LBXSCLSI	LBXVCM	3548		eligible
+LBDMONO	LBXALC	9179		eligible
+LBXTIB	LBX189LA	482		eligible
+LBDLYMNO	RHQ540	4019	990.0	eligible
+LBDNENO	URXOP3	1467		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXIRN	LBXTHG	3439		eligible
+LBXHCY	DR1TVK	8518		eligible
+LBXSAPSI	LBXF03LA	1330		eligible
+LBDHDL	LBX157LA	1329		eligible
+LBXSTB	LBXCBC	8807		eligible
+LBXGH	URXDMA	2970		eligible
+LBXSBU	URXDMA	2937		eligible
+LBXSTR	URXP10	1438		eligible
+LBXCPSI	PHOSPHORUS_mg	2231		eligible
+LBDMONO	how_many_years_in_house	9356	1351.0	eligible
+LBXCRP	SMD070	4164		eligible
+LBXPLTSI	LBXPDE	1402		eligible
+LBXLYPCT	total_days_5drink_year	1846		eligible
+LBXSTP	LBX099LA	1336		eligible
+LBXSAPSI	LBX066LA	1350		eligible
+LBXSUA	URXGNS	2948		eligible
+LBXSGTSI	LBXLUZ	9223		eligible
+LBXSASSI	LBX052LA	1347		eligible
+LBXSLDSI	taking_birth_control	1468	296.0	eligible
+LBXSASSI	PHOSPHORUS_mg	9206		eligible
+LBXSAPSI	LBXCBC	8811		eligible
+LBXSCLSI	URXUCO	3077		eligible
+LBXSTR	URXP03	1426		eligible
+LBXFER	LBXMIR	419		eligible
+LBXSCR	SXQ280	2385	608.0	eligible
+LBXSOSSI	LBXD02LA	1324		eligible
+LBXSTB	LBXMIR	1392		eligible
+LBXSNASI	URXOP4	1419		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXCPSI	LBX128LA	626		eligible
+LBXBAPCT	LBXRST	8832		eligible
+LBDHDL	URXUCS	3090		eligible
+LBDLYMNO	LBX101LA	1341		eligible
+LBXSC3SI	LBX157LA	1329		eligible
+LBXSC3SI	URXUCO	3053		eligible
+LBXSTB	LBX157LA	1328		eligible
+LBXFER	total_days_drink_year	1455		eligible
+LBXHCY	LBXTHG	8872		eligible
+LBXSCA	quantity_drink_per_day	5003		eligible
+LBDLDL	LBXD05LA	600		eligible
+LBXSGB	LBXCBC	8800		eligible
+LBDNENO	RHQ540	4019	990.0	eligible
+LBXSAPSI	LBX110LA	1340		eligible
+LBXSGTSI	SMD090	4436		eligible
+LBXSOSSI	SMD410	9274	1816.0	eligible
+LBDPCT	LBXTHG	3439		eligible
+LBXSAPSI	LBXF06LA	1327		eligible
+LBXSGTSI	LBXVST	3345		eligible
+LBXSATSI	LBXVAR	2591		eligible
+LBXHGB	LBXF09LA	1315		eligible
+LBXHGB	LBX087LA	1349		eligible
+LBDHDL	URXUHG	3073		eligible
+LBXSAPSI	LBX157LA	1329		eligible
+LBXSTP	LBXME	2591		eligible
+LBXSLDSI	URXOP3	1445		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXMPSI	URXUBE	3126		eligible
+LBXMMA	URXP20	1268		eligible
+LBDHDL	LBX101LA	1350		eligible
+LBDMONO	URXP03	1435		eligible
+LBXSUA	LBXCBC	8809		eligible
+LBXSAL	SMD410	9275	1816.0	eligible
+LBXSLDSI	LBXVST	3310		eligible
+LBDLDL	LBX180LA	612		eligible
+LBXSOSSI	LBX074LA	1349		eligible
+LBDLYMNO	URXP06	1447		eligible
+LBXSBU	URXUTL	3077		eligible
+LBDLYMNO	LBXPDE	1391		eligible
+LBXCPSI	LBX101LA	631		eligible
+LBXNEPCT	SMD080	4528		eligible
+LBXFER	LBXVIE	2860		eligible
+LBXLYPCT	LBXF02LA	1317		eligible
+LBXRDW	LBXLYC	9232		eligible
+LBXSTB	URXUTU	3076		eligible
+LBXSIR	LBXTHG	9263		eligible
+LBDBANO	URXUTL	3114		eligible
+LBXMOPCT	number_close_friends	5296		eligible
+LBXSUA	DR1TATOC	8906		eligible
+LBXRBCSI	cigarette_smoking	5847	2228.0	eligible
+LBXCPSI	SELENIUM_mcg	2231		eligible
+URXUMA	LBXHPE	1386		eligible
+LBXHGB	LBX149LA	1334		eligible
+URXUMASI	RIBOFLAVIN_mg	4725		eligible
+LBXSC3SI	LBXVST	3312		eligible
+LBDHDL	LBX195LA	1299		eligible
+LBXSNASI	LBXEND	1321		eligible
+LBXSAPSI	LBXF10LA	1316		eligible
+LBXSGB	URXOP6	1448		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSBU	LBXD02LA	1325		eligible
+LBXSASSI	URXP04	1439		eligible
+LBXSNASI	LBXTO1	2593		eligible
+URXUMASI	LBXHPE	1386		eligible
+URXUMA	RIBOFLAVIN_mg	9536		eligible
+LBXRBCSI	DR1TFF	9030		eligible
+LBXSATSI	LBX052LA	1347		eligible
+LBXSTB	LBXF09LA	1314		eligible
+LBXSCR	URXUPT	3077		eligible
+LBDLYMNO	URXP05	1393		eligible
+LBXSC3SI	smell_tobacco	2432	511.0	eligible
+LBDBANO	LBX101LA	1341		eligible
+LBXSBU	LBXF03LA	1330		eligible
+LBDHDL	LBX118LA	1340		eligible
+LBXSBU	LBXV4C	3448		eligible
+LBXHGB	LBX151LA	1334		eligible
+LBXSASSI	LBXVAR	2590		eligible
+LBXSATSI	LBX087LA	1347		eligible
+LBXSOSSI	LBXF03LA	1329		eligible
+URXUMA	first_degree_support	5414	1607.0	eligible
+URXUMASI	first_degree_support	2766	783.0	eligible
+LBXMPSI	LBXVCM	3549		eligible
+LBXSKSI	SMD430	1737		eligible
+LBXSOSSI	LBXEND	1321		eligible
+LBXSKSI	DSDCOUNT	9275		eligible
+LBXSGB	CALCIUM_mg	9164		eligible
+LBXCPSI	LBXHPE	678		eligible
+LBXMOPCT	SMD080	4528		eligible
+LBXPLTSI	LBXBHC	1404		eligible
+LBXCPSI	LBX177LA	628		eligible
+LBXSATSI	LBXHXC	1327		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXMCVSI	URXP10	1458		eligible
+LBXSC3SI	LBXHE1	5337	2080.0	eligible
+LBXSATSI	LBX110LA	1338		eligible
+LBDNENO	LBXODT	1380		eligible
+LBXHGB	LBX189LA	1297		eligible
+LBDHDL	LBX167LA	1330		eligible
+LBXSGB	VITAMIN_C_mg	9160		eligible
+LBXHCT	LBXF10LA	1316		eligible
+LBXSGTSI	LBX195LA	1298		eligible
+LBXSGB	SELENIUM_mcg	9259		eligible
+LBXSTP	supplement_count	9259		eligible
+LBXTIB	URXP15	466		eligible
+LBXCPSI	URXUCO	763		eligible
+LBDHDL	LBX087LA	1349		eligible
+LBXTIB	LBX187LA	495		eligible
+LBDHDL	URXDMA	2946		eligible
+LBXSCR	LBXB12	9179		eligible
+LBDMONO	drink_five_per_day	6736	1107.0	eligible
+LBXSAL	total_days_drink_year	4998		eligible
+LBXIRN	URXDAZ	1106		eligible
+LBXCPSI	supplement_count	2229		eligible
+LBXEPP	SMQ120	1121	7.0	category_n_below_200
+LBXGLU	RHQ540	1918	478.0	eligible
+LBXSKSI	supplement_count	9271		eligible
+LBXCPSI	LBXVEB	572		eligible
+LBXSGTSI	LBX066LA	1349		eligible
+LBXSPH	cigarette_smoking	5772	2198.0	eligible
+LBXCRP	LBXHE2	5365	1023.0	eligible
+URXUMA	LBXVIE	9133		eligible
+LBXMCVSI	SMD090	4492		eligible
+URXUMASI	LBXVIE	4524		eligible
+LBDLYMNO	LBXF02LA	1317		eligible
+LBDHDL	DUQ100	2386	494.0	eligible
+LBXSIR	URXETL	2947		eligible
+LBXHCT	LBXOXY	1417		eligible
+LBXMCVSI	URXUCO	3126		eligible
+LBXSUA	LBX149LA	1333		eligible
+LBXSASSI	LBX156LA	1341		eligible
+LBXPLTSI	LBXODT	1390		eligible
+LBXSCA	LBXRST	8869		eligible
+LBXHGB	LBXVAR	2595		eligible
+LBXFER	LBXGHC	423		eligible
+LBXSGTSI	LBX189LA	1296		eligible
+LBDNENO	URXUCD	3103		eligible
+LBXHCT	DR1TFDFE	9030		eligible
+URXUMA	DR1TLZ	9255		eligible
+LBXSASSI	LBX153LA	1347		eligible
+LBXHGB	LBX110LA	1340		eligible
+LBXSATSI	LBXHE1	5334	2079.0	eligible
+LBXEPP	THIAMIN_mg	2822		eligible
+LBDMONO	URXETL	2969		eligible
+LBXSAPSI	LBX149LA	1334		eligible
+LBXGH	LBX052LA	1347		eligible
+LBXIRN	URXETL	1106		eligible
+LBDHDL	LBXCOT	9308		eligible
+LBXMOPCT	LBXD05LA	1324		eligible
+LBXSASSI	LBX138LA	1346		eligible
+LBXCRP	LBXF01LA	1327		eligible
+LBXMOPCT	use_water_treatment	9305	2395.0	eligible
+LBXSC3SI	URXP05	1383		eligible
+LBXSUA	supplement_count	9270		eligible
+URXUMASI	DR1TLZ	4560		eligible
+LBXSASSI	taking_birth_control	1468	296.0	eligible
+LBXGH	LBX180LA	1346		eligible
+LBXSAPSI	DR1TFF	8908		eligible
+LBXLYPCT	LBXF06LA	1318		eligible
+LBXTIB	LBX153LA	494		eligible
+LBXMPSI	LBXCRY	9192		eligible
+LBXCRP	LBX101LA	1350		eligible
+LBDHDL	SXQ280	2393	609.0	eligible
+LBXSPH	LBXF01LA	1326		eligible
+LBDBANO	SMD070	4171		eligible
+LBXSCA	taking_birth_control	1476	297.0	eligible
+LBDBANO	URXOP3	1467		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSC3SI	taking_birth_control	1468	296.0	eligible
+LBXCPSI	URXUSB	763		eligible
+LBXHCT	LBXGTC	9205		eligible
+LBXSBU	LBXVXY	3573		eligible
+LBXPLTSI	LBXGHC	1400		eligible
+LBXMCHSI	SXQ265	4751	250.0	eligible
+URXUMA	DR1TVARA	9255		eligible
+LBXBAP	LBXME	2594		eligible
+LBXPLTSI	LBXHE2	5358	1022.0	eligible
+LBXGH	LBXBEC	9225		eligible
+URXUMASI	DR1TVARA	4560		eligible
+LBDNENO	taking_birth_control	1496	302.0	eligible
+LBXSATSI	LBX149LA	1332		eligible
+LBXMCVSI	SMD070	4190		eligible
+LBXCPSI	SMQ120	1981	177.0	category_n_below_200
+LBXGH	URXP11	1313		eligible
+LBDLDL	URXUCD	1447		eligible
+LBXSC3SI	URXOP6	1449		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSATSI	LBX206LA	1329		eligible
+LBXCRP	number_close_friends	5279		eligible
+LBXSGB	LBXVST	3343		eligible
+LBXHGB	URXP10	1458		eligible
+LBXMCHSI	URXP01	1508		eligible
+LBDHDL	LBXF02LA	1326		eligible
+LBXSGTSI	LBX110LA	1339		eligible
+LBXSAPSI	LBXMIR	1392		eligible
+LBXSCA	LBX178LA	1346		eligible
+LBXGH	LBXF04LA	1326		eligible
+LBXCRP	LBX167LA	1330		eligible
+LBXFER	LBXCBC	2748		eligible
+LBXSBU	DR1TSUGR	8908		eligible
+LBXSPH	quantity_drink_per_day	5002		eligible
+LBXSUA	LBX195LA	1298		eligible
+LBXSAPSI	LBX195LA	1299		eligible
+LBXSPH	URXUCS	3076		eligible
+LBXBAPCT	LBXWME	3323		eligible
+LBXSCLSI	LBXBHC	1404		eligible
+LBXHCY	URXUHG	2930		eligible
+LBXHCT	quantity_drink_per_day	5051		eligible
+LBXSGTSI	LBXFOL	9239		eligible
+LBXSUA	URXETL	2948		eligible
+LBXHCT	smell_tobacco	2463	517.0	eligible
+LBXSTR	LBXD07LA	1319		eligible
+LBXSASSI	URXP11	1294		eligible
+LBDBANO	URXETD	2969		eligible
+LBXSTP	URXUMO	3072		eligible
+LBXGH	URXMHP	2990		eligible
+LBDMONO	DUQ100	2396	497.0	eligible
+LBXSAPSI	LBXBV	892	394.0	eligible
+LBXFER	LBX074LA	420		eligible
+LBXSGTSI	LBX151LA	1333		eligible
+LBXSC3SI	SMD070	4107		eligible
+LBXFER	LBXF03LA	416		eligible
+LBXFER	LBXRST	2746		eligible
+LBXSOSSI	LBXCOT	9270		eligible
+LBXCPSI	num_months_longest_job	1396		eligible
+LBXSCR	LBXCOT	9271		eligible
+LBDMONO	LBXBEC	9184		eligible
+LBXSOSSI	URXUHG	3060		eligible
+LBXGH	LBXOXY	1416		eligible
+LBXSGB	VITAMIN_B_6_mg	9150		eligible
+LBXPLTSI	LBXRBF	9333		eligible
+LBDHDL	LBX151LA	1334		eligible
+LBXRBCSI	URXUBA	3126		eligible
+LBXSGTSI	LBX149LA	1333		eligible
+LBXCPSI	SMQ020	1982	989.0	eligible
+LBXSTR	DR1TSUGR	8903		eligible
+LBDPCT	LBXRBF	3415		eligible
+LBXCRP	LBX105LA	1335		eligible
+LBDHDL	DR1TATOC	8941		eligible
+LBXHCY	LBXVST	3140		eligible
+LBXHCT	LBXF02LA	1326		eligible
+LBXHGB	LBXHCB	1404		eligible
+LBDLYMNO	LBXF05LA	1319		eligible
+LBXSBU	SMD080	4491		eligible
+LBXSLDSI	URXP21	1293		eligible
+LBXSGTSI	LBX087LA	1348		eligible
+LBXGLU	LBX153LA	630		eligible
+LBXSCR	URXP02	1478		eligible
+LBXSGB	LBXLYC	9212		eligible
+LBXSGTSI	LBXVBZ	3545		eligible
+LBXSUA	LBXTNA	1401		eligible
+LBXHGB	age_stopped_birth_control	2489		eligible
+LBXHCT	LBXPDE	1402		eligible
+LBXHGB	LBXOXY	1417		eligible
+LBDBANO	SMD030	3812		eligible
+LBXSTB	URXP07	1431		eligible
+LBXSASSI	LBXPDE	1402		eligible
+LBXSAL	LBXF09LA	1315		eligible
+LBXTIB	URXP06	519		eligible
+LBXSUA	LBX189LA	1296		eligible
+LBXSOSSI	LBXGTC	9197		eligible
+LBXTIB	LBX087LA	495		eligible
+LBXSUA	LBX151LA	1333		eligible
+LBXBAPCT	LBX167LA	1321		eligible
+LBXSTP	DSDCOUNT	9263		eligible
+LBXPLTSI	SMD055	1053		eligible
+LBXMCHSI	LBXVAR	2595		eligible
+LBDEONO	LBXVTO	3481		eligible
+LBXSATSI	LBX151LA	1332		eligible
+LBXCPSI	LBX153LA	631		eligible
+LBXSGTSI	LBX028LA	1325		eligible
+LBXSGB	VITAMIN_B_12_mcg	9151		eligible
+LBXSUA	quantity_drink_per_day	5001		eligible
+LBDLDL	LBXBPB	4366		eligible
+LBXRDW	POTASSIUM_mg	9403		eligible
+LBDNENO	LBXME	2578		eligible
+LBDHDL	URXETL	2958		eligible
+LBXPLTSI	LBXTCDLA	1333		eligible
+LBXSLDSI	LBXPCB	1325		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSGB	LBXHA	9266	4139.0	eligible
+LBXSBU	LBXVIE	9225		eligible
+LBXSUA	DR1TRET	8906		eligible
+LBXSKSI	quantity_drink_per_day	5002		eligible
+LBDLYMNO	LBXF10LA	1307		eligible
+LBDNENO	URXUUR	3114		eligible
+LBDHDL	LBX149LA	1334		eligible
+LBXSTB	LBXALC	9216		eligible
+LBXSGTSI	LBXHCB	1404		eligible
+LBXHCY	URXOP3	1470		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXTIB	LBX138LA	495		eligible
+LBXGLU	LBX170LA	627		eligible
+LBXNEPCT	taking_birth_control	1496	302.0	eligible
+LBXSTB	URXETL	2947		eligible
+LBDLYMNO	LBX195LA	1292		eligible
+LBXMOPCT	LBX118LA	1331		eligible
+LBXSLDSI	LBXGTC	9127		eligible
+LBXSAPSI	LBX151LA	1334		eligible
+LBXCRP	URXP10	1442		eligible
+LBXCPSI	VITAMIN_A_IU	2217		eligible
+LBXSGTSI	LBX206LA	1330		eligible
+LBXSOSSI	URXP04	1439		eligible
+LBXPLTSI	LBXF10LA	1316		eligible
+LBDEONO	LBXHA	9280	4142.0	eligible
+LBXSAL	LBXCBC	8811		eligible
+LBXSPH	URXUHG	3059		eligible
+LBXHGB	URXMNP	2992		eligible
+LBDLDL	num_months_longest_job	1360		eligible
+LBXRDW	SMD090	4492		eligible
+LBXCPSI	LBXVXY	580		eligible
+LBDLYMNO	LBX157LA	1320		eligible
+LBXGLU	LBXVME	1674		eligible
+LBXTIB	total_days_drink_year	1779		eligible
+LBXSBU	LBX105LA	1335		eligible
+LBXGLU	LBXHXC	613		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSATSI	LBX189LA	1295		eligible
+LBXGH	URXP04	1458		eligible
+LBXLYPCT	LBXHA	9280	4142.0	eligible
+LBDLDL	LBX196LA	610		eligible
+LBXSUA	PHOSPHORUS_mg	9273		eligible
+LBXPLTSI	URXUSB	3126		eligible
+LBXRBCSI	LBX167LA	1330		eligible
+LBDPCT	URXOP2	519		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSASSI	LBXF08LA	1319		eligible
+LBDLDL	LBXF09LA	593		eligible
+LBXFER	LBXDIE	419		eligible
+LBXCRP	LBX157LA	1329		eligible
+LBDMONO	SMD090	4473		eligible
+LBXGLU	LBXB12	4450		eligible
+LBXNEPCT	URXOP3	1467		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXHGB	LBX052LA	1349		eligible
+LBXLYPCT	LBXPDE	1391		eligible
+LBXMOPCT	CALCIUM_mg	9255		eligible
+LBDHDL	LBX189LA	1297		eligible
+LBXSCA	LBX172LA	1341		eligible
+LBXSAPSI	LBX189LA	1297		eligible
+LBXTIB	LBXF07LA	493		eligible
+LBXSTR	quantity_drink_per_day	5000		eligible
+LBXSTB	URXMC1	2954		eligible
+URXUMASI	LBXTHG	4610		eligible
+LBXSGB	SMD100CO	4177		eligible
+LBXSGB	URXP06	1435		eligible
+LBXSCLSI	URXDAZ	2948		eligible
+LBXSAPSI	LBXOXY	1417		eligible
+LBXSAPSI	DR1TBCAR	8908		eligible
+LBXSC3SI	LBXCBC	8761		eligible
+URXUMA	LBXTHG	9288		eligible
+LBXSTB	URXUHG	3059		eligible
+LBXSCLSI	LBXVTO	3499		eligible
+LBDNENO	SMD055	1047		eligible
+LBXSASSI	LBXVBF	3414		eligible
+LBDMONO	LBXVBZ	3528		eligible
+LBXSAPSI	LBX087LA	1349		eligible
+LBXSAPSI	SMD100CO	4181		eligible
+LBXEPP	DUQ100	997	165.0	category_n_below_200
+LBXSAPSI	RIBOFLAVIN_mg	9179		eligible
+LBXSTP	LBXVXY	3569		eligible
+LBXSAL	LBXWME	3315		eligible
+LBXSC3SI	LBXCRY	9119		eligible
+LBXSAPSI	SMD090	4436		eligible
+LBXMOPCT	SMD410	9354	1834.0	eligible
+LBXRDW	num_months_main_job	2461		eligible
+LBDNENO	URXP10	1448		eligible
+LBXGH	URXUMO	3118		eligible
+LBDMONO	LBXCRY	9144		eligible
+LBXMCVSI	LBXVST	3348		eligible
+LBXLYPCT	LBXTCDLA	1324		eligible
+LBXCPSI	COPPER_mg	2221		eligible
+LBDPCT	URXP15	466		eligible
+LBXBAP	how_long_estrogen	47		total_complete_n_below_200
+LBXSAL	LBX074LA	1350		eligible
+LBXGLU	URXUHG	1497		eligible
+LBXIRN	URXMC1	1107		eligible
+LBXNEPCT	total_days_5drink_year	1846		eligible
+LBXBAPCT	LBX178LA	1337		eligible
+LBDLDL	SMD070	1924		eligible
+LBDLYMNO	URXP02	1488		eligible
+LBDHDL	LBXVID	9311		eligible
+LBXSIR	how_long_estrogen	618		eligible
+LBXGLU	IRON_mg	4457		eligible
+LBXSCA	LBXF01LA	1327		eligible
+LBXSATSI	LBX128LA	1339		eligible
+LBXTIB	LBX206LA	489		eligible
+LBXSC3SI	SMD090	4405		eligible
+LBXRDW	URXUCD	3115		eligible
+LBXSAPSI	VITAMIN_B_6_mg	9163		eligible
+LBXEPP	VITAMIN_B_6_mg	2820		eligible
+LBXSC3SI	cigarette_smoking	5728	2180.0	eligible
+LBXTIB	LBXVCT	1529		eligible
+LBXSAPSI	LBX183LA	1345		eligible
+LBXHCY	SMD430	1665		eligible
+LBXGLU	VITAMIN_B_12_mcg	4453		eligible
+LBDNENO	URXDMA	2957		eligible
+LBXSTR	LBXF03LA	1330		eligible
+LBXRBCSI	LBXVIE	9232		eligible
+LBXSLDSI	LBXF04LA	1326		eligible
+LBXSGTSI	DR1TLZ	8906		eligible
+LBXSCR	URXP03	1426		eligible
+LBDNENO	URXP05	1393		eligible
+LBXSCA	LBXWBM	3386		eligible
+LBXSATSI	LBXVBF	3415		eligible
+LBXSTP	LBXTO1	2591		eligible
+LBXEPP	LBXV3A	523		eligible
+LBXTIB	LBXFOL	3430		eligible
+LBDMONO	LBXCBC	8773		eligible
+LBXHCT	age_stopped_birth_control	2489		eligible
+LBXSCLSI	URXUBA	3077		eligible
+LBXCRP	LBX177LA	1343		eligible
+LBDLDL	URXUCO	1448		eligible
+LBXSC3SI	LBXF09LA	1315		eligible
+LBDMONO	URXP02	1488		eligible
+LBDNENO	URXMBP	2976		eligible
+LBXEPP	taking_birth_control	1380	300.0	eligible
+LBDLYMNO	URXP07	1441		eligible
+LBXGH	LBXVBF	3451		eligible
+LBXCPSI	LBX180LA	629		eligible
+LBXFER	LBX128LA	418		eligible
+LBXSOSSI	LBXD03LA	1331		eligible
+LBXHGB	LBX195LA	1299		eligible
+URXUMA	DR1TATOC	9255		eligible
+LBXTIB	LBXME	1355		eligible
+LBXSCA	URXP03	1426		eligible
+LBXSTR	URXUTU	3075		eligible
+LBDNENO	URXP02	1488		eligible
+LBXSGB	LBXVXY	3569		eligible
+LBXMPSI	LBXF01LA	1327		eligible
+URXUMASI	DR1TATOC	4560		eligible
+LBDMONO	LBXVST	3333		eligible
+LBXTIB	LBXF05LA	493		eligible
+LBXHGB	smell_tobacco	2463	517.0	eligible
+LBXSCR	URXP07	1431		eligible
+LBXSUA	LBX172LA	1340		eligible
+LBXTIB	URXP07	517		eligible
+LBXBAP	age_stopped_birth_control	732		eligible
+LBXSUA	LBX110LA	1339		eligible
+LBXHCY	LBXVXY	3343		eligible
+LBXTIB	LBXF03LA	492		eligible
+URXUMA	LBXF01LA	1309		eligible
+URXUMASI	LBXF01LA	1309		eligible
+LBXSAPSI	RHQ556	610		eligible
+LBXHCY	URXP05	1397		eligible
+LBDLYMNO	URXMHH	2976		eligible
+LBDHDL	LBXF06LA	1327		eligible
+LBXSOSSI	DSDCOUNT	9275		eligible
+LBDMONO	URXETD	2969		eligible
+URXUMASI	RHQ510	2289	248.0	eligible
+LBXSUA	LBX087LA	1348		eligible
+LBXSGB	LBXF10LA	1315		eligible
+LBXSBU	SMD055	1034		eligible
+LBDPCT	URXMC1	1107		eligible
+LBXSUA	SMQ050	4582		eligible
+LBXSGTSI	age_started_birth_control	2757		eligible
+LBXSAPSI	COPPER_mg	9225		eligible
+LBXEPP	SMD410	2902	569.0	eligible
+LBDHDL	LBX177LA	1343		eligible
+LBXSASSI	LBX118LA	1338		eligible
+LBXSIR	LBXVTO	3497		eligible
+LBXSTR	LBX187LA	1345		eligible
+LBXHCY	URXUSB	2946		eligible
+LBXSAL	supplement_count	9272		eligible
+LBXSKSI	LBXGTC	9197		eligible
+LBXSASSI	URXP03	1426		eligible
+LBXSTP	LBXD05LA	1332		eligible
+LBXBAPCT	URXP11	1305		eligible
+LBXGH	private_water_source	9253	1198.0	eligible
+LBDNENO	smell_tobacco	2456	515.0	eligible
+LBXTIB	LBXOXY	512		eligible
+LBDLYMNO	how_long_estrogen	628		eligible
+LBDPCT	quantity_drink_per_day	1779		eligible
+LBXSCLSI	LBX151LA	1334		eligible
+LBDMONO	taking_birth_control	1496	302.0	eligible
+LBXSOSSI	LBXD04LA	1329		eligible
+LBXTIB	SMD030	1057		eligible
+LBXIRN	URXOP2	519		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXFER	LBX146LA	419		eligible
+LBXSLDSI	LBXME	2590		eligible
+LBXEPP	LBXRST	2723		eligible
+LBXHGB	LBXF06LA	1327		eligible
+LBXLYPCT	SMD100NI	4218		eligible
+LBXSAL	URXP04	1439		eligible
+LBDNENO	URXP07	1441		eligible
+LBXMCVSI	LBX156LA	1343		eligible
+LBXSAPSI	occupation	2948	190.0	category_n_below_200
+LBDLDL	SMD080	2095		eligible
+LBXSPH	LBDRUIU	2593		eligible
+LBXHCY	URXDAZ	2827		eligible
+LBXNEPCT	first_degree_support	5313	1579.0	eligible
+LBXGH	LBX170LA	1343		eligible
+LBXTIB	quantity_drink_per_day	1779		eligible
+LBXCRP	LBX066LA	1350		eligible
+LBDMONO	URXUSB	3114		eligible
+LBXSC3SI	SMQ020	8262	4019.0	eligible
+LBXSBU	LBX146LA	1349		eligible
+LBXSAPSI	LBXTCDLA	1333		eligible
+LBXSASSI	LBX180LA	1346		eligible
+LBXLYPCT	number_close_friends	5296		eligible
+LBXPLTSI	LBX187LA	1345		eligible
+LBXFER	LBX110LA	419		eligible
+LBXSAPSI	SMD080	4491		eligible
+LBDMONO	SMQ150	4166	580.0	eligible
+LBXSCA	LBXWCM	3386		eligible
+LBXTIB	LBX110LA	493		eligible
+LBXHCY	URXETD	2827		eligible
+LBXLYPCT	LBXF10LA	1307		eligible
+LBXSCLSI	LBXPDE	1402		eligible
+LBXPLTSI	SXQ280	2397	610.0	eligible
+LBXSAPSI	URXUCO	3077		eligible
+LBXSPH	URXUCD	3065		eligible
+LBXCPSI	LBXME	1241		eligible
+LBXFER	URXP03	436		eligible
+LBXSAPSI	total_days_5drink_year	1837		eligible
+LBXSAL	LBX180LA	1348		eligible
+LBXBAPCT	SMD030	3812		eligible
+LBXRBCSI	LBXPDT	1403		eligible
+LBXSTP	LBXPCB	1326		"model_error: KeyError(""['Variable_type'] not in index"")"
+LBXSAL	DSDCOUNT	9276		eligible
+LBXSNASI	LBXBCD	9268		eligible
+LBXHCT	LBX157LA	1329		eligible
+LBDMONO	LBXBPB	9341		eligible
+LBXSASSI	LBXTHG	9200		eligible
+LBXSC3SI	LBXVBZ	3512		eligible
+LBXSATSI	LBX195LA	1298		eligible
+LBXCRP	LBXVBF	3457		eligible
+LBXSASSI	DUQ100	2378	493.0	eligible
+LBXSLDSI	LBXCOT	9200		eligible
+LBXSCA	LBX028LA	1326		eligible
+LBXSOSSI	quantity_drink_per_day	5002		eligible
+LBXSGTSI	LBXVCM	3547		eligible
+LBXHGB	LBXD07LA	1319		eligible
+LBXCRP	URXP06	1441		eligible
+LBXSAPSI	DR1TLZ	8908		eligible
+LBDHDL	DR1TFF	8941		eligible
+LBXSPH	LBXBHC	1404		eligible
+LBXBAP	LBXWCM	905		eligible
+URXUMA	RHQ510	4651	560.0	eligible
+LBDMONO	num_months_longest_job	2882		eligible
+LBDNENO	URXETD	2969		eligible
+LBXTIB	LBXF04LA	492		eligible
+LBXSLDSI	SMQ120	4120	378.0	eligible
+LBXSCR	URXP04	1439		eligible
+LBXCRP	LBXTNA	1400		eligible
+LBXHCT	LBXD07LA	1319		eligible
+LBXSTR	FOLIC_ACID_mcg	9109		eligible
+LBXFER	LBX156LA	416		eligible
+LBXMCVSI	LBXVBZ	3546		eligible
+LBDMONO	LBXALD	1381		eligible
+LBXFER	LBX189LA	409		eligible
+LBXSCR	URXP21	1293		eligible
+LBXSBU	SMD100CO	4181		eligible
+URXUMASI	VITAMIN_B_6_mg	4717		eligible
+LBXSAPSI	LBXF05LA	1328		eligible
+LBXHCY	URXP01	1502		eligible

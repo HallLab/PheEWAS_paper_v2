@@ -1,0 +1,2 @@
+Variable,discovery_selected_transformation,synchronized_transformation,reason
+LBDMONO,log,log1p,"Replication contains zero values, so log(x) is undefined; log1p(x) applied to both cohorts."

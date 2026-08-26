@@ -1,0 +1,8 @@
+Variable,discovery_selected,synchronized,reason
+SMD080,reflected_log,none,"Confirmed harmonized definition and units; opposite cohort skew directions, so retained untransformed in both cohorts."
+SMD100CO,reflected_log,none,"Confirmed harmonized definition and units; opposite cohort skew directions, so retained untransformed in both cohorts."
+SMD057,log,log1p,Replication contains zero.
+SMD070,log,log1p,Replication contains zero.
+SMD075,log,log1p,Replication contains zero.
+SMD090,log,log1p,Replication contains zero.
+SMQ050,log,log1p,Replication contains zero.

@@ -1,0 +1,22 @@
+{
+  "scope": "survey_weighted_discovery_replication_pheewas",
+  "uses_step1_variable_reconciliation": true,
+  "uses_step4_resolved_weight_mapping": true,
+  "analysis_signature": "d2c54b9d67313095904f7aeb902f285e77043f6b6f413281f3bea524063742f5",
+  "min_n": 200,
+  "standardize_data": true,
+  "discovery_fdr_selection_threshold": 0.1,
+  "replication_multiplicity_family": "discovery-selected hypotheses with completed replication models",
+  "n_common_phenotypes": 55,
+  "n_common_exposures": 322,
+  "n_urinary_exposures": 55,
+  "n_successful_discovery_tests": 17710,
+  "n_discovery_selected_pairs": 1897,
+  "n_successful_replication_tests": 1849,
+  "n_fdr_significant_in_both": 1171,
+  "urinary_adjustment": "log_URXUCR",
+  "model_exclusions": [
+    "ATENOLOL",
+    "LISINOPRIL"
+  ]
+}

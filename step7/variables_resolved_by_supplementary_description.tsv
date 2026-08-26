@@ -1,0 +1,195 @@
+var	var_desc	Description_source_file
+BMXBMI	Body Mass Index (kg/m**2)	VarDescription.csv
+BMXCALF	Maximal Calf Circumference (cm)	VarDescription.csv
+BMXHEAD	Head Circumference (cm)	VarDescription.csv
+BMXHT	Standing Height (cm)	VarDescription.csv
+BMXLEG	Upper Leg Length (cm)	VarDescription.csv
+BMXRECUM	Recumbent Length (cm)	VarDescription.csv
+BMXSUB	Subscapular Skinfold (mm)	VarDescription.csv
+BMXTHICR	Thigh Circumference (cm)	VarDescription.csv
+BMXTRI	Triceps Skinfold (mm)	VarDescription.csv
+BMXWAIST	Waist Circumference (cm)	VarDescription.csv
+BMXWT	Weight (kg)	VarDescription.csv
+BPXCHR	60 sec HR (30 sec HR * 2)	VarDescription.csv
+BPXPLS	60 sec. pulse (30 sec. pulse * 2):	VarDescription.csv
+CFDFINSH	Exercises Finished	VarDescription.csv
+CFDRIGHT	Exercises Correct	VarDescription.csv
+DXDTOBMD	Total BMD (g/cm^2)	VarDescription.csv
+DXDTOFAT	Total Fat (g)	VarDescription.csv
+DXDTOLE	Total Lean excl BMC (g)	VarDescription.csv
+DXDTRLE	Trunk Lean excl BMC (g)	VarDescription.csv
+DXXHEBMD	Head BMD (g/cm^2)	VarDescription.csv
+DXXLSBMD	Lumber Spine BMD (g/cm^2)	VarDescription.csv
+DXXPEBMD	Lumber Pelvis BMD (g/cm^2)	VarDescription.csv
+DXXTRFAT	Trunk Fat (g)	VarDescription.csv
+LBDBANO	Basophils number (1000 cells/uL)	VarDescription.csv
+LBDEONO	Eosinophils number (1000 cells/uL)	VarDescription.csv
+LBDHDD	Direct HDL-Cholesterol (mg/dL)	VarDescription.csv
+LBDHDL	Direct HDL-Cholesterol (mg/dL)	VarDescription.csv
+LBDLDL	LDL-cholesterol (mg/dL)	VarDescription.csv
+LBDLYMNO	Lymphocyte number (1000 cells/uL)	VarDescription.csv
+LBDMONO	Monocyte number (1000 cells/uL)	VarDescription.csv
+LBDNENO	Segmented neutrophils num (1000 cell/uL)	VarDescription.csv
+LBDP3	Prostate specific antigen ratio (%)	VarDescription.csv
+LBDPCT	Transferrin saturation (%)	VarDescription.csv
+LBXAPB	Apolipoprotein (B) (mg/dL)	VarDescription.csv
+LBXBAP	Bone alkaline phosphotase (ug/L)	VarDescription.csv
+LBXBAPCT	Basophils percent (%)	VarDescription.csv
+LBXCPSI	C-peptide: SI(nmol/L)	VarDescription.csv
+LBXCRP	C-reactive protein(mg/dL)	VarDescription.csv
+LBXEOPCT	Eosinophils percent (%)	VarDescription.csv
+LBXEPP	Protoporphyrin (ug/dL RBC)	VarDescription.csv
+LBXFB	Fibrinogen (mg/dL)	VarDescription.csv
+LBXFER	Ferritin (ng/mL)	VarDescription.csv
+LBXFSH	Follicle stimulating hormone (mIU/mL)	VarDescription.csv
+LBXGH	Glycohemoglobin (%)	VarDescription.csv
+LBXGLT	Two Hour Glucose(OGTT) (mg/dL)	VarDescription.csv
+LBXGLU	Fasting Glucose (mg/dL)	VarDescription.csv
+LBXGLUSI	Plasma glucose: SI(mmol/L)	VarDescription.csv
+LBXHCT	Hematocrit (%)	VarDescription.csv
+LBXHCY	Homocysteine (umol/L)	VarDescription.csv
+LBXHGB	Hemoglobin (g/dL)	VarDescription.csv
+LBXIN	Insulin (uU/mL )	VarDescription.csv
+LBXINSI	Insulin: SI(pmol/L)	VarDescription.csv
+LBXLH	Luteinizing hormone (mIU/mL)	VarDescription.csv
+LBXLYPCT	Lymphocyte percent (%)	VarDescription.csv
+LBXMC	MCHC (g/dL)	VarDescription.csv
+LBXMCHSI	Mean cell hemoglobin (pg)	VarDescription.csv
+LBXMCVSI	Mean cell volume (fL)	VarDescription.csv
+LBXMMA	Methylmalonic acid (umol/L)	VarDescription.csv
+LBXMOPCT	Monocyte percent (%)	VarDescription.csv
+LBXMPSI	Mean platelet volume (fL)	VarDescription.csv
+LBXNEPCT	Segmented neutrophils percent (%)	VarDescription.csv
+LBXP1	Total prostate specific antigen (ng/mL)	VarDescription.csv
+LBXP2	Free prostate specific antigen (ng/mL)	VarDescription.csv
+LBXPLTSI	Platelet count SI (1000 cells/uL)	VarDescription.csv
+LBXPT21	Parathyroid Hormone(Elecys method) pg/mL	VarDescription.csv
+LBXRBCSI	Red blood cell count (million cells/uL)	VarDescription.csv
+LBXRDW	Red cell distribution width (%)	VarDescription.csv
+LBXSAL	Albumin (g/dL)	VarDescription.csv
+LBXSAPSI	Alkaline phosphatase (U/L)	VarDescription.csv
+LBXSASSI	Aspartate aminotransferase AST (U/L)	VarDescription.csv
+LBXSATSI	Alanine aminotransferase ALT (U/L)	VarDescription.csv
+LBXSBU	Blood urea nitrogen (mg/dL)	VarDescription.csv
+LBXSC3SI	Bicarbonate: SI (mmol/L)	VarDescription.csv
+LBXSCA	Calcium, total (mg/dL)	VarDescription.csv
+LBXSCH	Cholesterol, total (mg/dL)	VarDescription.csv
+LBXSCLSI	Chloride: SI (mmol/L)	VarDescription.csv
+LBXSCR	Creatinine (mg/dL)	VarDescription.csv
+LBXSCRINV	1/Creatinine (mg/dL)	VarDescription.csv
+LBXSGB	Globulin (g/dL)	VarDescription.csv
+LBXSGL	Glucose, serum (mg/dL)	VarDescription.csv
+LBXSGTSI	Gamma glutamyl transferase (U/L)	VarDescription.csv
+LBXSIR	Iron, refigerated (ug/dL)	VarDescription.csv
+LBXSKSI	Potassium: SI (mmol/L)	VarDescription.csv
+LBXSLDSI	Lactate dehydrogenase LDH (U/L)	VarDescription.csv
+LBXSNASI	Sodium: SI (mmol/L)	VarDescription.csv
+LBXSOSSI	Osmolality: SI (mmol/Kg)	VarDescription.csv
+LBXSPH	Phosphorus (mg/dL)	VarDescription.csv
+LBXSTB	Bilirubin, total (mg/dL)	VarDescription.csv
+LBXSTP	Protein, total (g/dL)	VarDescription.csv
+LBXSTR	Triglycerides (mg/dL)	VarDescription.csv
+LBXSUA	Uric acid (mg/dL)	VarDescription.csv
+LBXT4	Thyroxine (T4) (ug/dL)	VarDescription.csv
+LBXTC	Total Cholesterol (mg/dL)	VarDescription.csv
+LBXTFR	Transferrin Receptor (mg/L)	VarDescription.csv
+LBXTIB	Total iron binding capacity (ug/dL)	VarDescription.csv
+LBXTR	Triglyceride (mg/dL)	VarDescription.csv
+LBXTSH	Thyroid stim hormone (TSH) (IU/L)	VarDescription.csv
+LBXWBCSI	White blood cell count (1000 cells/uL)	VarDescription.csv
+MDIS	mean diastolic	VarDescription.csv
+MSYS	mean systolic	VarDescription.csv
+PHAFSTHR	Total length of food fast, hours	VarDescription.csv
+PHAFSTMN	Total length of food fast, minutes	VarDescription.csv
+SSMEL	Melamine	VarDescription.csv
+TELOMEAN	Mean Telomere Length	VarDescription.csv
+URX4FP	4-fluoro-3-phenoxybenzoic (ug/L) acid	VarDescription.csv
+URXAAZ	Atrazine (ug/L)	VarDescription.csv
+URXACE	Acetochlor mercapturate (ug/L) result	VarDescription.csv
+URXAPE	Acephate (ug/L)	VarDescription.csv
+URXATZ	Atrazine mercapturate (ug/L) result	VarDescription.csv
+URXBSM	Bensulfuron methyl (ug/L)	VarDescription.csv
+URXCB3	dibromovinyl-dimeth prop carboacid(ug/L)	VarDescription.csv
+URXCBF	Carbofuranphenol (ug/L) result	VarDescription.csv
+URXCCC	dichlorovnl-dimeth prop carboacid (ug/L)	VarDescription.csv
+URXCHS	Chlorsulfuron (ug/L)	VarDescription.csv
+URXCMH	chloro-hydro-meth-chromen-one/ol (ug/L)	VarDescription.csv
+URXCPM	3,5,6-trichloropyridinol (ug/L) result	VarDescription.csv
+URXCRS	Creatinine, urine (umol/L)	VarDescription.csv
+URXDAM	Desethyl atrazine mercapturate (ug/L)	VarDescription.csv
+URXDCZ	Diaminochloroatrazine (ug/L)	VarDescription.csv
+URXDEE	DEET (ug/L)	VarDescription.csv
+URXDIZ	Oxypyrimidine (ug/L) result	VarDescription.csv
+URXDPY	diethylaminomethylpyrimidinol/one (ug/L)	VarDescription.csv
+URXDTZ	Desethyl atrazine (ug/L)	VarDescription.csv
+URXEMM	Ethametsulfuron methyl (ug/L)	VarDescription.csv
+URXETU	Ethylenethio urea (ug/L)	VarDescription.csv
+URXFRM	Foramsulfuron (ug/L)	VarDescription.csv
+URXHLS	Halosulfuron (ug/L)	VarDescription.csv
+URXMAL	Malathion diacid (ug/L)	VarDescription.csv
+URXMET	Metolachlor mercapturate (ug/L) result	VarDescription.csv
+URXMMI	Methamidaphos (ug/L)	VarDescription.csv
+URXMSM	Mesosulfuron methyl (ug/L)	VarDescription.csv
+URXMTM	Metsulfuron methyl (ug/L)	VarDescription.csv
+URXMTO	Dimethoate (ug/L)	VarDescription.csv
+URXNOS	Nicosulfuron (ug/L)	VarDescription.csv
+URXNT	N-telopeptides (NTx) (nmol BCE)	VarDescription.csv
+URXOMO	O-methoate (ug/L)	VarDescription.csv
+URXOXS	Oxasulfuron (ug/L)	VarDescription.csv
+URXPIM	Primisulfuron methyl (ug/L)	VarDescription.csv
+URXPPX	2-isopropoxyphenol (ug/L) result	VarDescription.csv
+URXPRO	Prosulfuron (ug/L)	VarDescription.csv
+URXPTU	Propylenethio urea (ug/L)	VarDescription.csv
+URXRIM	Rimsulfuron (ug/L)	VarDescription.csv
+URXSIS	Desisopropryl atrazine (ug/L)	VarDescription.csv
+URXSMM	Sulfometuron methyl (ug/L)	VarDescription.csv
+URXSSF	Sulfosulfuron (ug/L)	VarDescription.csv
+URXTCC	Dichlorvinyl dimeth-prop carboacid, ug/L	VarDescription.csv
+URXTHF	Thifensulfuron methyl (ug/L)	VarDescription.csv
+URXTRA	Triasulfuron (ug/L)	VarDescription.csv
+URXTRN	Triflusulfuron methyl (ug/L)	VarDescription.csv
+URXUCR	Creatinine, urine (mg/dL)	VarDescription.csv
+URXUCRSI	Creatinine, urine (umol/L)	VarDescription.csv
+URXUMA	Albumin, urine (ug/mL)	VarDescription.csv
+URXUMASI	Albumin, urine (mg/L) SI	VarDescription.csv
+URXUMS	Albumin, urine (mg/L)	VarDescription.csv
+any_cancer_self_report	Any cancer or malignancy?	VarDescription.csv
+any_diabetes	Any Diabetes (FBG >= 126 mg/dL or self-report)	VarDescription.csv
+any_family_cad	Any family with heart attack or angina?	VarDescription.csv
+any_ht	Any Hypertension? (BP >= 139/90 or self report)	VarDescription.csv
+bladder_cancer_self_report	bladder_cancer_self_report	VarDescription.csv
+blood_cancer_self_report	blood_cancer_self_report	VarDescription.csv
+bone_cancer_self_report	bone_cancer_self_report	VarDescription.csv
+brain_cancer_self_report	brain_cancer_self_report	VarDescription.csv
+breast_cancer_self_report	breast_cancer_self_report	VarDescription.csv
+cad	Any CAD (self report)	VarDescription.csv
+cervix_cacner_self_report	cervix_cacner_self_report	VarDescription.csv
+colon_cancer_self_report	colon_cancer_self_report	VarDescription.csv
+current_asthma	Current asthma?	VarDescription.csv
+esophagus_cancer_self_report	esophagus_cancer_self_report	VarDescription.csv
+ever_arthritis	Ever arthritis?	VarDescription.csv
+ever_asthma	Ever asthma?	VarDescription.csv
+ever_osteo_arthritis	Ever osteo arthritis?	VarDescription.csv
+ever_rheumatoid_arthritis	Ever rheumatoid arthritis?	VarDescription.csv
+gallbladder_cancer_self_report	gallbladder_cancer_self_report	VarDescription.csv
+kidney_cancer_self_report	kidney_cancer_self_report	VarDescription.csv
+larynx_cancer_self_report	larynx_cancer_self_report	VarDescription.csv
+leukemia_self_report	leukemia_self_report	VarDescription.csv
+liver_cancer_self_report	liver_cancer_self_report	VarDescription.csv
+lung_cancer_self_report	lung_cancer_self_report	VarDescription.csv
+lymphoma_self_report	lymphoma_self_report	VarDescription.csv
+melanoma_self_report	melanoma_self_report	VarDescription.csv
+mouth_cancer_self_report	mouth_cancer_self_report	VarDescription.csv
+nervous_cancer_self_report	nervous_cancer_self_report	VarDescription.csv
+other_cancer_self_report	other_cancer_self_report	VarDescription.csv
+other_skin_cancer_self_report	other_skin_cancer_self_report	VarDescription.csv
+ovarian_cancer_self_report	ovarian_cancer_self_report	VarDescription.csv
+pancreatic_cancer_self_report	pancreatic_cancer_self_report	VarDescription.csv
+prostate_cancer_self_report	prostate_cancer_self_report	VarDescription.csv
+rectum_cancer_self_report	rectum_cancer_self_report	VarDescription.csv
+skin_cancer_self_report	skin_cancer_self_report	VarDescription.csv
+soft_cancer_self_report	soft_cancer_self_report	VarDescription.csv
+stomach_cancer_self_report	stomach_cancer_self_report	VarDescription.csv
+testis_cancer_self_report	testis_cancer_self_report	VarDescription.csv
+thyroid_cancer_self_report	thyroid_cancer_self_report	VarDescription.csv
+uterine_cancer_self_report	uterine_cancer_self_report	VarDescription.csv

@@ -1,0 +1,41 @@
+Variable,Cohort,Detected_type,Analysis_type,Reason
+BETA_CAROTENE_mcg,discovery,binary,categorical,Manual QC specification; categorical even if only two levels are observed.
+BETA_CAROTENE_mcg,replication,categorical,categorical,Manual QC specification; categorical even if only two levels are observed.
+DRD350JQ,discovery,binary,categorical,Manual QC specification; categorical even if only two levels are observed.
+DRD350JQ,replication,categorical,categorical,Manual QC specification; categorical even if only two levels are observed.
+DRD370PQ,discovery,categorical,categorical,Manual QC specification; categorical even if only two levels are observed.
+DRD370PQ,replication,categorical,categorical,Manual QC specification; categorical even if only two levels are observed.
+CALCIUM_Unknown,discovery,categorical,categorical,Manual QC specification; categorical even if only two levels are observed.
+CALCIUM_Unknown,replication,categorical,categorical,Manual QC specification; categorical even if only two levels are observed.
+MAGNESIUM_Unknown,discovery,categorical,categorical,Manual QC specification; categorical even if only two levels are observed.
+MAGNESIUM_Unknown,replication,categorical,categorical,Manual QC specification; categorical even if only two levels are observed.
+VITAMIN_B_12_Unknown,discovery,categorical,categorical,Manual QC specification; categorical even if only two levels are observed.
+VITAMIN_B_12_Unknown,replication,categorical,categorical,Manual QC specification; categorical even if only two levels are observed.
+L_GLUTAMINE_gm,discovery,continuous,continuous,Manual QC specification.
+L_GLUTAMINE_gm,replication,continuous,continuous,Manual QC specification.
+RHQ598,discovery,continuous,continuous,Manual QC specification.
+RHQ598,replication,continuous,continuous,Manual QC specification.
+how_long_estrogen_progestin_patch,discovery,continuous,continuous,Manual QC specification.
+how_long_estrogen_progestin_patch,replication,continuous,continuous,Manual QC specification.
+DRD350AQ,discovery,continuous,continuous,Manual QC specification.
+DRD350AQ,replication,continuous,continuous,Manual QC specification.
+DRD350CQ,discovery,continuous,continuous,Manual QC specification.
+DRD350CQ,replication,continuous,continuous,Manual QC specification.
+DRD350DQ,discovery,continuous,continuous,Manual QC specification.
+DRD350DQ,replication,continuous,continuous,Manual QC specification.
+DRD350EQ,discovery,continuous,continuous,Manual QC specification.
+DRD350EQ,replication,continuous,continuous,Manual QC specification.
+DRD350GQ,discovery,continuous,continuous,Manual QC specification.
+DRD350GQ,replication,continuous,continuous,Manual QC specification.
+DRD370CQ,discovery,continuous,continuous,Manual QC specification.
+DRD370CQ,replication,continuous,continuous,Manual QC specification.
+DRD370GQ,discovery,continuous,continuous,Manual QC specification.
+DRD370GQ,replication,continuous,continuous,Manual QC specification.
+DRD370HQ,discovery,continuous,continuous,Manual QC specification.
+DRD370HQ,replication,continuous,continuous,Manual QC specification.
+DRD370RQ,discovery,continuous,continuous,Manual QC specification.
+DRD370RQ,replication,continuous,continuous,Manual QC specification.
+DRD370SQ,discovery,continuous,continuous,Manual QC specification.
+DRD370SQ,replication,continuous,continuous,Manual QC specification.
+LBDSY3,discovery,continuous,continuous,Manual QC specification.
+LBDSY3,replication,continuous,continuous,Manual QC specification.

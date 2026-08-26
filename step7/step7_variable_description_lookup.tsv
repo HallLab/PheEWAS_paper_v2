@@ -1,0 +1,91 @@
+Analysis_variable	Requested_or_base_variable	Description_lookup_variable	Variable_description	Plot_label	LA_suffix	PCB_LA_handling	Description_source_file	Description_source_priority	Description_conflict_count
+CALCIUM_mg	CALCIUM_mg	CALCIUM_mg	Calcium (mg)	Calcium (mg)	False	False	Manual Step 7 override	-1	1
+COPPER_mg	COPPER_mg	COPPER_mg	Copper (mg)	Copper (mg)	False	False	Manual Step 7 override	-1	1
+DSDCOUNT	DSDCOUNT	DSDCOUNT	Total # of dietary supplements taken	Total # of dietary supplements taken	False	False	Manual Step 7 override	-1	1
+FOLIC_ACID_mcg	FOLIC_ACID_mcg	FOLIC_ACID_mcg	Folic acid (mcg)	Folic acid (mcg)	False	False	Manual Step 7 override	-1	1
+IRON_mg	IRON_mg	IRON_mg	Iron (mg)	Iron (mg)	False	False	Manual Step 7 override	-1	1
+LBDHDL	LBDHDL	LBDHDL	Direct HDL-Cholesterol (mg/dL)	Direct HDL-Cholesterol (mg/dL)	False	False	VarDescription.csv	1	2
+LBDLDL	LBDLDL	LBDLDL	LDL-cholesterol (mg/dL)	LDL-cholesterol (mg/dL)	False	False	VarDescription.csv	1	1
+LBDLYMNO	LBDLYMNO	LBDLYMNO	Lymphocyte number (1000 cells/uL)	Lymphocyte number (1000 cells/uL)	False	False	VarDescription.csv	1	2
+LBDMONO	LBDMONO	LBDMONO	Monocyte number (1000 cells/uL)	Monocyte number (1000 cells/uL)	False	False	VarDescription.csv	1	2
+LBDNENO	LBDNENO	LBDNENO	Segmented neutrophils num (1000 cell/uL)	Segmented neutrophils num (1000 cell/uL)	False	False	VarDescription.csv	1	2
+LBDPCT	LBDPCT	LBDPCT	Transferrin saturation (%)	Transferrin saturation (%)	False	False	VarDescription.csv	1	1
+LBX105LA	LBX105	LBX105	PCB105 (ng/g)	PCB105 (ng/g)	True	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	1
+LBX146LA	LBX146	LBX146	PCB146 (ng/g)	PCB146 (ng/g)	True	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	1
+LBX172LA	LBX172	LBX172	PCB172 (ng/g)	PCB172 (ng/g)	True	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	1
+LBX177LA	LBX177	LBX177	PCB177 (ng/g)	PCB177 (ng/g)	True	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	1
+LBX178LA	LBX178	LBX178	PCB178 (ng/g)	PCB178 (ng/g)	True	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	1
+LBX183LA	LBX183	LBX183	PCB183 (ng/g)	PCB183 (ng/g)	True	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	1
+LBXB12	LBXB12	LBXB12	Vitamin B12, serum (pg/mL)	Vitamin B12, serum (pg/mL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	2
+LBXBCD	LBXBCD	LBXBCD	Cadmium (ug/L)	Cadmium (ug/L)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+LBXBHC	LBXBHC	LBXBHC	Beta-hexachlorocyclohexane (ng/g)	Beta-hexachlorocyclohexane (ng/g)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	1
+LBXBPB	LBXBPB	LBXBPB	Lead (ug/dL)	Lead (ug/dL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+LBXCOT	LBXCOT	LBXCOT	Cotinine (ng/mL)	Cotinine (ng/mL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+LBXCRP	LBXCRP	LBXCRP	C-reactive protein(mg/dL)	C-reactive protein(mg/dL)	False	False	VarDescription.csv	1	1
+LBXD07LA	LBXD07	LBXD07	1,2,3,4,6,7,8,9-ocdd (fg/g)	1,2,3,4,6,7,8,9-ocdd (fg/g)	True	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	1
+LBXFER	LBXFER	LBXFER	Ferritin (ng/mL)	Ferritin (ng/mL)	False	False	VarDescription.csv	1	2
+LBXFOL	LBXFOL	LBXFOL	Folate, serum (ng/mL)	Folate, serum (ng/mL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+LBXGH	LBXGH	LBXGH	Glycohemoglobin (%)	Glycohemoglobin (%)	False	False	VarDescription.csv	1	1
+LBXGLU	LBXGLU	LBXGLU	Fasting Glucose (mg/dL)	Fasting Glucose (mg/dL)	False	False	VarDescription.csv	1	2
+LBXGTC	LBXGTC	LBXGTC	g-tocopherol(ug/dL)	g-tocopherol(ug/dL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	3
+LBXHCT	LBXHCT	LBXHCT	Hematocrit (%)	Hematocrit (%)	False	False	VarDescription.csv	1	1
+LBXHCY	LBXHCY	LBXHCY	Homocysteine (umol/L)	Homocysteine (umol/L)	False	False	VarDescription.csv	1	1
+LBXHGB	LBXHGB	LBXHGB	Hemoglobin (g/dL)	Hemoglobin (g/dL)	False	False	VarDescription.csv	1	1
+LBXIRN	LBXIRN	LBXIRN	Iron, Frozen Serum (ug/dL)	Iron, Frozen Serum (ug/dL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	3
+LBXMCHSI	LBXMCHSI	LBXMCHSI	Mean cell hemoglobin (pg)	Mean cell hemoglobin (pg)	False	False	VarDescription.csv	1	1
+LBXMCVSI	LBXMCVSI	LBXMCVSI	Mean cell volume (fL)	Mean cell volume (fL)	False	False	VarDescription.csv	1	1
+LBXMOPCT	LBXMOPCT	LBXMOPCT	Monocyte percent (%)	Monocyte percent (%)	False	False	VarDescription.csv	1	1
+LBXRBCSI	LBXRBCSI	LBXRBCSI	Red blood cell count (million cells/uL)	Red blood cell count (million cells/uL)	False	False	VarDescription.csv	1	2
+LBXRBF	LBXRBF	LBXRBF	Folate, RBC (ng/mL RBC)	Folate, RBC (ng/mL RBC)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+LBXRDW	LBXRDW	LBXRDW	Red cell distribution width (%)	Red cell distribution width (%)	False	False	VarDescription.csv	1	1
+LBXRPL	LBXRPL	LBXRPL	Retinyl palmitate(ug/dL)	Retinyl palmitate(ug/dL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	3
+LBXRST	LBXRST	LBXRST	Retinyl stearate(ug/dL)	Retinyl stearate(ug/dL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	3
+LBXSAL	LBXSAL	LBXSAL	Albumin (g/dL)	Albumin (g/dL)	False	False	VarDescription.csv	1	1
+LBXSAPSI	LBXSAPSI	LBXSAPSI	Alkaline phosphatase (U/L)	Alkaline phosphatase (U/L)	False	False	VarDescription.csv	1	2
+LBXSASSI	LBXSASSI	LBXSASSI	Aspartate aminotransferase AST (U/L)	Aspartate aminotransferase AST (U/L)	False	False	VarDescription.csv	1	3
+LBXSATSI	LBXSATSI	LBXSATSI	Alanine aminotransferase ALT (U/L)	Alanine aminotransferase ALT (U/L)	False	False	VarDescription.csv	1	3
+LBXSBU	LBXSBU	LBXSBU	Blood urea nitrogen (mg/dL)	Blood urea nitrogen (mg/dL)	False	False	VarDescription.csv	1	1
+LBXSCA	LBXSCA	LBXSCA	Calcium, total (mg/dL)	Calcium, total (mg/dL)	False	False	VarDescription.csv	1	3
+LBXSCR	LBXSCR	LBXSCR	Creatinine (mg/dL)	Creatinine (mg/dL)	False	False	VarDescription.csv	1	1
+LBXSGB	LBXSGB	LBXSGB	Globulin (g/dL)	Globulin (g/dL)	False	False	VarDescription.csv	1	1
+LBXSGTSI	LBXSGTSI	LBXSGTSI	Gamma glutamyl transferase (U/L)	Gamma glutamyl transferase (U/L)	False	False	VarDescription.csv	1	3
+LBXSIR	LBXSIR	LBXSIR	Iron, refigerated (ug/dL)	Iron, refigerated (ug/dL)	False	False	VarDescription.csv	1	2
+LBXSLDSI	LBXSLDSI	LBXSLDSI	Lactate dehydrogenase LDH (U/L)	Lactate dehydrogenase LDH (U/L)	False	False	VarDescription.csv	1	2
+LBXSOSSI	LBXSOSSI	LBXSOSSI	Osmolality: SI (mmol/Kg)	Osmolality: SI (mmol/Kg)	False	False	VarDescription.csv	1	3
+LBXSTB	LBXSTB	LBXSTB	Bilirubin, total (mg/dL)	Bilirubin, total (mg/dL)	False	False	VarDescription.csv	1	2
+LBXSTR	LBXSTR	LBXSTR	Triglycerides (mg/dL)	Triglycerides (mg/dL)	False	False	VarDescription.csv	1	1
+LBXSUA	LBXSUA	LBXSUA	Uric acid (mg/dL)	Uric acid (mg/dL)	False	False	VarDescription.csv	1	1
+LBXTIB	LBXTIB	LBXTIB	Total iron binding capacity (ug/dL)	Total iron binding capacity (ug/dL)	False	False	VarDescription.csv	1	3
+LBXVIA	LBXVIA	LBXVIA	Vitamin A (ug/dL)	Vitamin A (ug/dL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2005-2006.txt	0	2
+LBXVIE	LBXVIE	LBXVIE	Vitamin E (ug/dL)	Vitamin E (ug/dL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2005-2006.txt	0	3
+MAGNESIUM_mg	MAGNESIUM_mg	MAGNESIUM_mg	Magnesium (mg)	Magnesium (mg)	False	False	Manual Step 7 override	-1	1
+PHOSPHORUS_mg	PHOSPHORUS_mg	PHOSPHORUS_mg	Phosphorus (mg)	Phosphorus (mg)	False	False	Manual Step 7 override	-1	1
+POTASSIUM_mg	POTASSIUM_mg	POTASSIUM_mg	Potassium (mg)	Potassium (mg)	False	False	Manual Step 7 override	-1	1
+RIBOFLAVIN	RIBOFLAVIN		Riboflavin	Riboflavin	False	False	Manual Step 7 override	-1	0
+RIBOFLAVIN_mg	RIBOFLAVIN_mg	RIBOFLAVIN_mg	Riboflavin (mg)	Riboflavin (mg)	False	False	Manual Step 7 override	-1	1
+SELENIUM_mcg	SELENIUM_mcg	SELENIUM_mcg	Selenium (mcg)	Selenium (mcg)	False	False	Manual Step 7 override	-1	1
+SMD410	SMD410	SMD410	Does anyone smoke in home?	Does anyone smoke in home?	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+SMQ020	SMQ020	SMQ020	Smoked at least 100 cigarettes in life	Smoked at least 100 cigarettes in life	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+THIAMIN	THIAMIN		Thiamin	Thiamin	False	False	Manual Step 7 override	-1	0
+THIAMIN_mg	THIAMIN_mg	THIAMIN_mg	Thiamin (mg)	Thiamin (mg)	False	False	Manual Step 7 override	-1	1
+URXUCO	URXUCO	URXUCO	Cobalt, urine (ng/mL)	Cobalt, urine (ng/mL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	2
+URXUMA	URXUMA	URXUMA	Albumin, urine (ug/mL)	Albumin, urine (ug/mL)	False	False	VarDescription.csv	1	1
+URXUMO	URXUMO	URXUMO	Molybdenum, urine (ng/mL)	Molybdenum, urine (ng/mL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	2
+URXUPB	URXUPB	URXUPB	Lead, urine (ng/mL)	Lead, urine (ng/mL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	2
+URXUTL	URXUTL	URXUTL	Thallium, urine (ng/mL)	Thallium, urine (ng/mL)	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt	0	2
+VITAMIN_A_IU	VITAMIN_A_IU	VITAMIN_A_IU	Vitamin A (IU)	Vitamin A (IU)	False	False	Manual Step 7 override	-1	1
+VITAMIN_A_mcg	VITAMIN_A_mcg	VITAMIN_A_mcg	Vitamin A (mcg)	Vitamin A (mcg)	False	False	Manual Step 7 override	-1	1
+VITAMIN_B_12	VITAMIN_B_12		Vitamin B12	Vitamin B12	False	False	Manual Step 7 override	-1	0
+VITAMIN_B_12_mcg	VITAMIN_B_12_mcg	VITAMIN_B_12_mcg	Vitamin B12 (mcg)	Vitamin B12 (mcg)	False	False	Manual Step 7 override	-1	1
+VITAMIN_B_6	VITAMIN_B_6		Vitamin B6	Vitamin B6	False	False	Manual Step 7 override	-1	0
+VITAMIN_B_6_mg	VITAMIN_B_6_mg	VITAMIN_B_6_mg	Vitamin B6 (mg)	Vitamin B6 (mg)	False	False	Manual Step 7 override	-1	1
+VITAMIN_C_mg	VITAMIN_C_mg	VITAMIN_C_mg	Vitamin C (mg)	Vitamin C (mg)	False	False	Manual Step 7 override	-1	1
+VITAMIN_D_mcg	VITAMIN_D_mcg		Vitamin D (mcg)	Vitamin D (mcg)	False	False	Manual Step 7 override	-1	0
+VITAMIN_E_mg	VITAMIN_E_mg		Vitamin E (mg)	Vitamin E (mg)	False	False	Manual Step 7 override	-1	0
+ZINC_mg	ZINC_mg		Zinc (mg)	Zinc (mg)	False	False	Manual Step 7 override	-1	0
+cigarette_smoking	cigarette_smoking	cigarette_smoking	Current Cigarette Smoker?	Current Cigarette Smoker?	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+quantity_drink_per_day	quantity_drink_per_day	quantity_drink_per_day	drink per day	drink per day	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+supplement_count	supplement_count	supplement_count	total supplement count	total supplement count	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+taking_birth_control	taking_birth_control	taking_birth_control	taking_birth_control	taking_birth_control	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+total_days_5drink_year	total_days_5drink_year	total_days_5drink_year	days 5 drinks in year	days 5 drinks in year	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1
+total_days_drink_year	total_days_drink_year	total_days_drink_year	days drink in year	days drink in year	False	False	VarDescription_keepcategories.txt; VarDescription_keepcategories_1999-2000.txt; VarDescription_keepcategories_2001-2002.txt; VarDescription_keepcategories_2003-2004.txt; VarDescription_keepcategories_2005-2006.txt	0	1

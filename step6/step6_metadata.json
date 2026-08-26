@@ -1,0 +1,38 @@
+{
+  "scope": "formal_race_ethnicity_effect_measure_modification",
+  "uses_reconciled_step1_to_step5_inputs": true,
+  "analysis_signature": "5ea9b46702aa94f3421e290023ac8170304fe86bb76d8b9b1f68659420102bc8",
+  "model": "phenotype ~ exposure + race_ethnicity + exposure:race_ethnicity + RIDAGEYR + female + BMXBMI + SES_LEVEL + SDDSRVYR",
+  "covariate_interactions": false,
+  "covariates_enter_as_main_effects_only": true,
+  "urinary_addition": "+ log_URXUCR",
+  "urinary_addition_applied_only_to_urinary_exposures": true,
+  "race_groups": [
+    "NHW",
+    "NHB",
+    "MA"
+  ],
+  "other_race_ethnicity_groups_excluded": true,
+  "race_reference": "NHW",
+  "interaction_test": "survey-adjusted joint Wald test",
+  "primary_multiple_testing_correction": "Benjamini-Hochberg FDR",
+  "primary_fdr_threshold": 0.1,
+  "bonferroni_sensitivity_threshold": 0.05,
+  "contrasts_run_only_after_cohort_joint_fdr_support": true,
+  "effective_sample_size": "Kish: sum(weights)^2 / sum(weights^2)",
+  "min_total_n": 200,
+  "min_exposure_category_n": 200,
+  "min_race_group_n": 50,
+  "medication_exposures_excluded": [
+    "ATENOLOL",
+    "LISINOPRIL"
+  ],
+  "n_discovery_pairs": 17710,
+  "n_discovery_interaction_fdr_0.10": 14,
+  "n_discovery_interaction_bonferroni_0.05": 2,
+  "n_replication_successful": 14,
+  "n_replication_interaction_fdr_0.10": 3,
+  "n_replication_interaction_bonferroni_0.05": 2,
+  "n_interaction_fdr_0.10_both": 3,
+  "n_interaction_bonferroni_0.05_both": 1
+}
