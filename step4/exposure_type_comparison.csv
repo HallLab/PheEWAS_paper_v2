@@ -407,7 +407,7 @@ LBXD05LA,continuous,continuous,continuous,continuous,True
 LBXD07LA,continuous,continuous,continuous,continuous,True
 LBXDFS,continuous,continuous,continuous,continuous,True
 LBXDFSF,continuous,continuous,continuous,continuous,True
-LBXDIE,continuous,continuous,continuous,continuous,True
+LBXDIELA,continuous,continuous,continuous,continuous,True
 LBXDTC,continuous,continuous,continuous,continuous,True
 LBXDY1,binary,binary,binary,binary,True
 LBXE72,continuous,continuous,continuous,continuous,True
@@ -439,12 +439,12 @@ LBXGTC,continuous,continuous,continuous,continuous,True
 LBXHA,binary,binary,binary,binary,True
 LBXHBC,binary,binary,binary,binary,True
 LBXHBS,binary,binary,binary,binary,True
-LBXHCB,continuous,continuous,continuous,continuous,True
+LBXHCBLA,continuous,continuous,continuous,continuous,True
 LBXHE1,binary,binary,binary,binary,True
 LBXHE2,binary,binary,binary,binary,True
 LBXHP1,continuous,continuous,continuous,continuous,True
-LBXHPE,continuous,continuous,continuous,continuous,True
-LBXHXC,continuous,continuous,continuous,continuous,True
+LBXHPELA,continuous,continuous,continuous,continuous,True
+LBXHXCLA,continuous,continuous,continuous,continuous,True
 LBXID1,continuous,continuous,continuous,continuous,True
 LBXID2,continuous,continuous,continuous,continuous,True
 LBXIE1,continuous,continuous,continuous,continuous,True
@@ -485,7 +485,7 @@ LBXMY1,binary,binary,binary,binary,True
 LBXMZ1,binary,binary,binary,binary,True
 LBXODT,continuous,continuous,continuous,continuous,True
 LBXOXY,continuous,continuous,continuous,continuous,True
-LBXPCB,continuous,continuous,continuous,continuous,True
+LBXPCBLA,continuous,continuous,continuous,continuous,True
 LBXPDE,continuous,continuous,continuous,continuous,True
 LBXPDT,continuous,continuous,continuous,continuous,True
 LBXPFBS,continuous,continuous,continuous,continuous,True

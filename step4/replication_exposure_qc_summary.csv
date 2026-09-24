@@ -433,10 +433,7 @@ URXOP3,continuous,1528,764,,0.0,0.0
 URXOP4,continuous,1494,316,,0.0,0.0
 URXOP5,continuous,1509,329,,0.0,0.0
 URXOP6,continuous,1528,75,,0.0,0.0
-LBXPCB,continuous,1326,1066,,0.0,0.0
 LBXTC2,continuous,1324,621,,0.0,0.0
-LBXHXC,continuous,1329,1030,,0.0,0.0
-LBXHCB,continuous,1404,909,,0.0,0.0
 LBXBHC,continuous,1404,887,,0.0,0.0
 LBXGHC,continuous,1400,147,,0.0,0.0
 LBXPDE,continuous,1402,1372,,0.0,0.0
@@ -444,7 +441,6 @@ LBXPDT,continuous,1403,671,,0.0,0.0
 LBXODT,continuous,1390,202,,0.0,0.0
 LBXOXY,continuous,1417,979,,0.0,0.0
 LBXTNA,continuous,1401,1115,,0.0,0.0
-LBXHPE,continuous,1405,660,,0.0,0.0
 LBXMIR,continuous,1392,474,,0.0,0.0
 URXP03,continuous,1504,1216,,0.0,0.0
 URXP04,continuous,1520,1410,,0.0,0.0
@@ -690,7 +686,6 @@ URXMOH,continuous,3121,884,,0.0,0.0
 URXMIB,continuous,3121,390,,0.0,0.0
 URXECP,continuous,3121,1287,,0.0,0.0
 LBXALD,continuous,1392,140,,0.0,0.0
-LBXDIE,continuous,1400,695,,0.0,0.0
 LBXEND,continuous,1321,136,,0.0,0.0
 LBXBB1,continuous,1454,573,,0.0,0.0
 LBXBR1,continuous,1422,54,,0.0,0.0
@@ -863,6 +858,11 @@ LBXF08LA,continuous,1321,227,,0.0,0.0
 LBXF09LA,continuous,1315,58,,0.0,0.0
 LBXF10LA,continuous,1316,134,,0.0,0.0
 LBXTCDLA,continuous,1333,97,,0.0,0.0
+LBXHCBLA,continuous,1404,301,,0.0,0.0
+LBXHPELA,continuous,1405,271,,0.0,0.0
+LBXDIELA,continuous,1400,260,,0.0,0.0
+LBXPCBLA,continuous,1326,499,,0.0,0.0
+LBXHXCLA,continuous,1329,423,,0.0,0.0
 how_many_years_in_house,categorical,9869,5,1408.0,,
 SMD450,categorical,48,3,3.0,,
 SMD440,categorical,102,3,23.0,,

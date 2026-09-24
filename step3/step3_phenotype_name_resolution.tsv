@@ -3,7 +3,6 @@ Discovery	URXUCR	URXUCR	URXUCR	Exact Step 2 column	True	False
 Discovery	LBXSCR	LBXSCR	LBXSCR	Exact Step 2 column	False	True
 Discovery	LBXSATSI	LBXSATSI	LBXSATSI	Exact Step 2 column	False	True
 Discovery	LBXSAL	LBXSAL	LBXSAL	Exact Step 2 column	False	True
-Discovery	URXUMASI	URXUMASI	URXUMASI	Exact Step 2 column	False	True
 Discovery	URXUMA	URXUMA	URXUMA	Exact Step 2 column	False	True
 Discovery	LBXSAPSI	LBXSAPSI	LBXSAPSI	Exact Step 2 column	False	True
 Discovery	LBXSASSI	LBXSASSI	LBXSASSI	Exact Step 2 column	False	True
@@ -13,7 +12,6 @@ Discovery	LBXBAP	LBXBAP	LBXBAP	Exact Step 2 column	False	True
 Discovery	LBXCPSI	LBXCPSI	LBXCPSI	Exact Step 2 column	False	True
 Discovery	LBXCRP	LBXCRP	LBXCRP	Exact Step 2 column	False	True
 Discovery	LBXSCLSI	LBXSCLSI	LBXSCLSI	Exact Step 2 column	False	True
-Discovery	LBXSCH	LBXSCH		Absent after Step 2 processing	False	False
 Discovery	LBDHDL	LBDHDL	LBDHDL	Exact Step 2 column	False	True
 Discovery	LBDLDL	LBDLDL	LBDLDL	Exact Step 2 column	False	True
 Discovery	LBXFER	LBXFER	LBXFER	Exact Step 2 column	False	True
@@ -60,7 +58,6 @@ Replication	URXUCR	URXUCR	URXUCR	Exact Step 2 column	True	False
 Replication	LBXSCR	LBXSCR	LBXSCR	Exact Step 2 column	False	True
 Replication	LBXSATSI	LBXSATSI	LBXSATSI	Exact Step 2 column	False	True
 Replication	LBXSAL	LBXSAL	LBXSAL	Exact Step 2 column	False	True
-Replication	URXUMASI	URXUMASI	URXUMASI	Exact Step 2 column	False	True
 Replication	URXUMA	URXUMA	URXUMA	Exact Step 2 column	False	True
 Replication	LBXSAPSI	LBXSAPSI	LBXSAPSI	Exact Step 2 column	False	True
 Replication	LBXSASSI	LBXSASSI	LBXSASSI	Exact Step 2 column	False	True
@@ -70,7 +67,6 @@ Replication	LBXBAP	LBXBAP	LBXBAP	Exact Step 2 column	False	True
 Replication	LBXCPSI	LBXCPSI	LBXCPSI	Exact Step 2 column	False	True
 Replication	LBXCRP	LBXCRP	LBXCRP	Exact Step 2 column	False	True
 Replication	LBXSCLSI	LBXSCLSI	LBXSCLSI	Exact Step 2 column	False	True
-Replication	LBXSCH	LBXSCH		Absent after Step 2 processing	False	False
 Replication	LBDHDL	LBDHDL	LBDHDL	Exact Step 2 column	False	True
 Replication	LBDLDL	LBDLDL	LBDLDL	Exact Step 2 column	False	True
 Replication	LBXFER	LBXFER	LBXFER	Exact Step 2 column	False	True

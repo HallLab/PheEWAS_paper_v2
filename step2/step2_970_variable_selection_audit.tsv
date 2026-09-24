@@ -450,7 +450,7 @@ LBXD05	LBXD05LA	LA suffix match	True	Retained after categorization
 LBXD07	LBXD07LA	LA suffix match	True	Retained after categorization
 LBXDFS	LBXDFS	Exact match	True	Retained after categorization
 LBXDFSF	LBXDFSF	Exact match	True	Retained after categorization
-LBXDIE	LBXDIE	Exact match	True	Retained after categorization
+LBXDIE	LBXDIELA	LA override (R2 lipid adjustment)	True	Retained after categorization
 LBXDTC	LBXDTC	Exact match	True	Retained after categorization
 LBXDY1	LBXDY1	Exact match	True	Retained after categorization
 LBXE72	LBXE72	Exact match	True	Retained after categorization
@@ -481,12 +481,12 @@ LBXGTC	LBXGTC	Exact match	True	Retained after categorization
 LBXHA	LBXHA	Exact match	True	Retained after categorization
 LBXHBC	LBXHBC	Exact match	True	Retained after categorization
 LBXHBS	LBXHBS	Exact match	True	Retained after categorization
-LBXHCB	LBXHCB	Exact match	True	Retained after categorization
+LBXHCB	LBXHCBLA	LA override (R2 lipid adjustment)	True	Retained after categorization
 LBXHE1	LBXHE1	Exact match	True	Retained after categorization
 LBXHE2	LBXHE2	Exact match	True	Retained after categorization
 LBXHP1	LBXHP1	Exact match	True	Retained after categorization
-LBXHPE	LBXHPE	Exact match	True	Retained after categorization
-LBXHXC	LBXHXC	Exact match	True	Retained after categorization
+LBXHPE	LBXHPELA	LA override (R2 lipid adjustment)	True	Retained after categorization
+LBXHXC	LBXHXCLA	LA override (R2 lipid adjustment)	True	Retained after categorization
 LBXID1	LBXID1	Exact match	True	Retained after categorization
 LBXID2	LBXID2	Exact match	True	Retained after categorization
 LBXIE1	LBXIE1	Exact match	True	Retained after categorization
@@ -528,7 +528,7 @@ LBXMY1	LBXMY1	Exact match	True	Retained after categorization
 LBXMZ1	LBXMZ1	Exact match	True	Retained after categorization
 LBXODT	LBXODT	Exact match	True	Retained after categorization
 LBXOXY	LBXOXY	Exact match	True	Retained after categorization
-LBXPCB	LBXPCB	Exact match	True	Retained after categorization
+LBXPCB	LBXPCBLA	LA override (R2 lipid adjustment)	True	Retained after categorization
 LBXPDE	LBXPDE	Exact match	True	Retained after categorization
 LBXPDT	LBXPDT	Exact match	True	Retained after categorization
 LBXPFBS	LBXPFBS	Exact match	True	Retained after categorization

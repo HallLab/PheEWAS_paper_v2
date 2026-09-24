@@ -1,6 +1,6 @@
 Node_code	Node_label	Number_of_connections	Best_pvalue
-LBXHCY	Homocysteine (umol/L)	25	2.1587155122735805e-14
+LBXHCY	Homocysteine (umol/L)	39	2.1587155122735805e-14
+LBXSBU	Blood urea nitrogen (mg/dL)	11	3.4148179264613293e-13
 LBXSGTSI	Gamma glutamyl transferase (U/L)	11	8.955846678882555e-11
 LBXHCT	Hematocrit (%)	6	3.450279280637996e-13
-LBXSTR	Triglycerides (mg/dL)	5	1.7990939160751137e-19
-LBDLYMNO	Lymphocyte number (1000 cells/uL)	5	1.7778920938698078e-13
+LBXMCHSI	Mean cell hemoglobin (pg)	6	7.98145487665402e-10

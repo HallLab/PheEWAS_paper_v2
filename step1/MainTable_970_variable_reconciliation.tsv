@@ -471,7 +471,7 @@ LBXD05	LBXD05LA	LA suffix match	False	True
 LBXD07	LBXD07LA	LA suffix match	False	True
 LBXDFS	LBXDFS	Exact match	False	True
 LBXDFSF	LBXDFSF	Exact match	False	True
-LBXDIE	LBXDIE	Exact match	False	True
+LBXDIE	LBXDIELA	LA override (R2 lipid adjustment)	False	True
 LBXDTC	LBXDTC	Exact match	False	True
 LBXDY1	LBXDY1	Exact match	False	True
 LBXE72	LBXE72	Exact match	False	True
@@ -502,12 +502,12 @@ LBXGTC	LBXGTC	Exact match	False	True
 LBXHA	LBXHA	Exact match	False	True
 LBXHBC	LBXHBC	Exact match	False	True
 LBXHBS	LBXHBS	Exact match	False	True
-LBXHCB	LBXHCB	Exact match	False	True
+LBXHCB	LBXHCBLA	LA override (R2 lipid adjustment)	False	True
 LBXHE1	LBXHE1	Exact match	False	True
 LBXHE2	LBXHE2	Exact match	False	True
 LBXHP1	LBXHP1	Exact match	False	True
-LBXHPE	LBXHPE	Exact match	False	True
-LBXHXC	LBXHXC	Exact match	False	True
+LBXHPE	LBXHPELA	LA override (R2 lipid adjustment)	False	True
+LBXHXC	LBXHXCLA	LA override (R2 lipid adjustment)	False	True
 LBXID1	LBXID1	Exact match	False	True
 LBXID2	LBXID2	Exact match	False	True
 LBXIE1	LBXIE1	Exact match	False	True
@@ -549,7 +549,7 @@ LBXMY1	LBXMY1	Exact match	False	True
 LBXMZ1	LBXMZ1	Exact match	False	True
 LBXODT	LBXODT	Exact match	False	True
 LBXOXY	LBXOXY	Exact match	False	True
-LBXPCB	LBXPCB	Exact match	False	True
+LBXPCB	LBXPCBLA	LA override (R2 lipid adjustment)	False	True
 LBXPDE	LBXPDE	Exact match	False	True
 LBXPDT	LBXPDT	Exact match	False	True
 LBXPFBS	LBXPFBS	Exact match	False	True

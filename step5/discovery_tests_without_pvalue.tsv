@@ -1,0 +1,23 @@
+Variable	Outcome	Variable_type	Weight	Converged	N	Beta	SE	Beta_pvalue	LRT_pvalue	Diff_AIC	pvalue	pvalue_bonferroni	pvalue_fdr
+DRD350AQ	LBDLDL			False									
+DRD350DQ	LBDLDL			False									
+DRD350FQ	LBDLDL			False									
+DRD350GQ	LBDLDL			False									
+DRD370EQ	LBDLDL			False									
+DRD370FQ	LBDLDL			False									
+LBXV3A	LBDLDL			False									
+SMD130	LBDLDL			False									
+DRD350AQ	LBXCPSI			False									
+DRD350DQ	LBXCPSI			False									
+DRD350FQ	LBXCPSI			False									
+DRD350GQ	LBXCPSI			False									
+DRD370EQ	LBXCPSI			False									
+DRD370FQ	LBXCPSI			False									
+LBXV3A	LBXCPSI			False									
+DRD350AQ	LBXGLU			False									
+DRD350DQ	LBXGLU			False									
+DRD350FQ	LBXGLU			False									
+DRD350GQ	LBXGLU			False									
+DRD370EQ	LBXGLU			False									
+DRD370FQ	LBXGLU			False									
+LBXV3A	LBXGLU			False									

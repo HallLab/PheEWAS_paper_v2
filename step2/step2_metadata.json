@@ -15,7 +15,6 @@
     "LBXSCR",
     "LBXSATSI",
     "LBXSAL",
-    "URXUMASI",
     "URXUMA",
     "LBXSAPSI",
     "LBXSASSI",
@@ -25,7 +24,6 @@
     "LBXCPSI",
     "LBXCRP",
     "LBXSCLSI",
-    "LBXSCH",
     "LBDHDL",
     "LBDLDL",
     "LBXFER",
@@ -74,7 +72,6 @@
     "LBXSCR",
     "LBXSATSI",
     "LBXSAL",
-    "URXUMASI",
     "URXUMA",
     "LBXSAPSI",
     "LBXSASSI",
@@ -84,7 +81,6 @@
     "LBXCPSI",
     "LBXCRP",
     "LBXSCLSI",
-    "LBXSCH",
     "LBDHDL",
     "LBDLDL",
     "LBXFER",
@@ -660,7 +656,6 @@
     "LBDLDL",
     "URXUCRSI",
     "URXUMA",
-    "URXUMASI",
     "LBXTO1",
     "LBXTO2",
     "LBXME",
@@ -714,10 +709,7 @@
     "URXOP5",
     "URXOP6",
     "CFDRIGHT",
-    "LBXPCB",
     "LBXTC2",
-    "LBXHXC",
-    "LBXHCB",
     "LBXBHC",
     "LBXGHC",
     "LBXPDE",
@@ -725,7 +717,6 @@
     "LBXODT",
     "LBXOXY",
     "LBXTNA",
-    "LBXHPE",
     "LBXMIR",
     "URXP03",
     "URXP04",
@@ -1046,7 +1037,6 @@
     "URXMIB",
     "URXECP",
     "LBXALD",
-    "LBXDIE",
     "LBXEND",
     "LBXBB1",
     "LBXBR1",
@@ -1245,7 +1235,12 @@
     "LBXF08LA",
     "LBXF09LA",
     "LBXF10LA",
-    "LBXTCDLA"
+    "LBXTCDLA",
+    "LBXHCBLA",
+    "LBXHPELA",
+    "LBXDIELA",
+    "LBXPCBLA",
+    "LBXHXCLA"
   ],
   "categorical_covariates": [
     "SES_LEVEL",
@@ -1282,6 +1277,15 @@
   "removed_variables": [
     "area",
     "LBXTC",
-    "LBXSCRINV"
-  ]
+    "LBXSCH",
+    "LBXSCRINV",
+    "URXUMASI"
+  ],
+  "lipid_adjusted_pop_overrides": {
+    "LBXHCB": "LBXHCBLA",
+    "LBXHPE": "LBXHPELA",
+    "LBXDIE": "LBXDIELA",
+    "LBXPCB": "LBXPCBLA",
+    "LBXHXC": "LBXHXCLA"
+  }
 }

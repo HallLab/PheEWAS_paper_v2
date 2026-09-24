@@ -15,7 +15,6 @@
     "LBXSCR",
     "LBXSATSI",
     "LBXSAL",
-    "URXUMASI",
     "URXUMA",
     "LBXSAPSI",
     "LBXSASSI",
@@ -25,7 +24,6 @@
     "LBXCPSI",
     "LBXCRP",
     "LBXSCLSI",
-    "LBXSCH",
     "LBDHDL",
     "LBDLDL",
     "LBXFER",
@@ -74,7 +72,6 @@
     "LBXSCR",
     "LBXSATSI",
     "LBXSAL",
-    "URXUMASI",
     "URXUMA",
     "LBXSAPSI",
     "LBXSASSI",
@@ -84,7 +81,6 @@
     "LBXCPSI",
     "LBXCRP",
     "LBXSCLSI",
-    "LBXSCH",
     "LBDHDL",
     "LBDLDL",
     "LBXFER",
@@ -127,5 +123,12 @@
     "LBDNENO",
     "LBXNEPCT",
     "LBXIRN"
-  ]
+  ],
+  "lipid_adjusted_pop_overrides": {
+    "LBXHCB": "LBXHCBLA",
+    "LBXHPE": "LBXHPELA",
+    "LBXDIE": "LBXDIELA",
+    "LBXPCB": "LBXPCBLA",
+    "LBXHXC": "LBXHXCLA"
+  }
 }
